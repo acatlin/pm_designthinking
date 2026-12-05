@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design Thinking for Data Scientists</title>
+<meta name="description" content="A short course for graduate data scientists: six ten-minute lessons, one reading, an AI tutor and a hands-on assignment on finding the right problem before building the model.">
+<link rel="stylesheet" href="assets/css/course.css">
+<script src="assets/js/course.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="site-title" href="index.html">Design Thinking <span>for Data Scientists</span></a>
+    <nav aria-label="Site">
+      <ul class="site-nav">
+        <li><a href="index.html#lessons">Lessons</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="assignment.html">Assignment</a></li>
+        <li><a href="tutor.html">AI tutor</a></li>
+        <li><a href="reference/cheat-sheet.html">Cheat sheet</a></li>
+        <li><a href="reference/glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="prose wide">
+  <div class="hero">
+    <p class="eyebrow">A short course for graduate data scientists</p>
+    <h1>Find the problem before you fit the model</h1>
+    <p class="lede">In 2006 Netflix offered $1 million for a recommendation algorithm 10% more accurate than its own. The ensemble that won was never put into production.</p>
+  </div>
+
+  <p>Netflix's engineers gave the reason themselves: <q><a href="https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-1-55838468f429">the additional accuracy gains that we measured did not seem to justify the engineering effort needed to bring them into a production environment</a></q>. Error in predicted ratings had been, in their words, <q>a proxy question that was easier to evaluate and quantify</q>. By the time it was answered, people were streaming, and a predicted star rating was one small part of helping someone find something to watch tonight.<span class="snref"></span><span class="sidenote">The contest was not wasted. Two methods from its first year went into production, and the same post says so. The lesson is about the metric, which had drifted away from what viewers needed.</span></p>
+
+  <p>You will meet this gap for the rest of your career: a number a model can win on, and a change in what a person does. They are not the same thing, and no amount of tuning turns one into the other.</p>
+
+  <p><a href="reference/glossary.html#design-thinking">Design thinking</a> is a way of working on the gap from the other side. Find out what people are trying to do. Frame the problem. Then try a cheap version with them before you build the expensive one. This course teaches it in the terms you already use: hypotheses, baselines, validation, metrics.</p>
+
+  <p><a class="button" href="lessons/0001-why-design-thinking.html">Start with lesson 1</a> <a class="button secondary" href="assignment.html">See the assignment</a></p>
+
+  <h2 id="plan">How the course runs</h2>
+  <ol class="path wide">
+    <li><strong>Before class · 25 minutes</strong>Read the Stanford d.school's six-page <a href="https://web.stanford.edu/~mshanks/MichaelShanks/files/509554.pdf">Process Guide</a>, then <a href="lessons/0001-why-design-thinking.html">lesson 1</a>. Expect a quiz on the reading.</li>
+    <li><strong>In class · 30 minutes</strong>A lecture with a live demonstration: one request for a model, taken through all five modes with a volunteer.</li>
+    <li><strong>After class · one week</strong><a href="assignment.html">The assignment</a>: a design sprint with three real people, and Claude Code as your teammate. Read lessons 2 to 6 as you reach each step.</li>
+    <li><strong>At any time</strong>The <a href="tutor.html">AI tutor</a> for practice on a problem of your choice, and the <a href="reference/cheat-sheet.html">cheat sheet</a> for every template.</li>
+  </ol>
+
+  <h2 id="lessons">Six lessons</h2>
+  <p>Each takes ten to twelve minutes and leaves you able to do one thing you could not do before. Each ends with a short quiz that also brings back questions from earlier lessons, because remembering is what makes it stay.</p>
+  <ol class="cards wide">
+    <li class="card" data-quiz-id="lesson-1">
+      <h3><a href="lessons/0001-why-design-thinking.html">1. The right answer to the wrong question</a></h3>
+      <p>Spot a solution-first brief, and rewrite its first sentence as a question about a person.</p>
+      <p class="meta">Why it matters <span class="done-badge"></span></p>
+    </li>
+    <li class="card" data-quiz-id="lesson-2">
+      <h3><a href="lessons/0002-the-process.html">2. Five modes, and why they loop</a></h3>
+      <p>Name the five modes, say what each produces, and tell whether a team should be diverging or converging.</p>
+      <p class="meta">The process <span class="done-badge"></span></p>
+    </li>
+    <li class="card" data-quiz-id="lesson-3">
+      <h3><a href="lessons/0003-empathize-and-define.html">3. From interviews to a point of view</a></h3>
+      <p>Write interview questions about the past, and turn your notes into a point of view: user, need, insight.</p>
+      <p class="meta">Empathize and Define <span class="done-badge"></span></p>
+    </li>
+    <li class="card" data-quiz-id="lesson-4">
+      <h3><a href="lessons/0004-ideate-prototype-test.html">4. Many ideas, one cheap test</a></h3>
+      <p>Name the riskiest assumption behind an idea, and design a prototype that tests it in under an hour.</p>
+      <p class="meta">Ideate, Prototype and Test <span class="done-badge"></span></p>
+    </li>
+    <li class="card" data-quiz-id="lesson-5">
+      <h3><a href="lessons/0005-design-thinking-in-product-management.html">5. Where it fits in product management</a></h3>
+      <p>Run a four-risk check on any request for a model, and choose a success metric that measures a change in behaviour.</p>
+      <p class="meta">Discovery, risks and outcomes <span class="done-badge"></span></p>
+    </li>
+    <li class="card" data-quiz-id="lesson-6">
+      <h3><a href="lessons/0006-jobs-to-be-done.html">6. Jobs to Be Done</a></h3>
+      <p>Rewrite a need as a job story, and name what your product would be hired instead of.</p>
+      <p class="meta">A second lens on needs <span class="done-badge"></span></p>
+    </li>
+  </ol>
+
+  <h2 id="practice">Then do it</h2>
+  <p>Reading about interviews is not interviewing. The course is built so that most of your time goes on the two things below.</p>
+  <ul class="cards wide">
+    <li class="card">
+      <h3><a href="assignment.html">The assignment: a design sprint in a repo</a></h3>
+      <p>One brief, three real people, one tested prototype, and a one-page product brief in which every claim traces back to something a person said or did.</p>
+      <p class="meta">One week · about six hours</p>
+    </li>
+    <li class="card">
+      <h3><a href="tutor.html">An AI tutor that makes you do the thinking</a></h3>
+      <p>One prompt turns an AI assistant into a coach for a problem you choose. It asks one question at a time and will not write your answers.</p>
+      <p class="meta">Twenty minutes a session</p>
+    </li>
+    <li class="card">
+      <h3><a href="reference/cheat-sheet.html">Cheat sheet</a></h3>
+      <p>Every template on one printable page: interview questions, point of view, How might we, riskiest assumption, feedback grid, product brief.</p>
+      <p class="meta">Reference</p>
+    </li>
+    <li class="card">
+      <h3><a href="reference/glossary.html">Glossary</a></h3>
+      <p>Each term with one meaning, its source, and a translation into data science where there is one.</p>
+      <p class="meta">Reference</p>
+    </li>
+    <li class="card">
+      <h3><a href="resources.html">Resources</a></h3>
+      <p>The best free readings and videos, each with a time, a reason to open it, and a note on how far to trust it.</p>
+      <p class="meta">Annotated list</p>
+    </li>
+  </ul>
+
+  <div class="callout ds">
+    <p class="callout-title">If you are sceptical</p>
+    <p>Good. The evidence for design thinking is thinner than its reputation, and IDEO, the design firm whose definition this course uses, says it is <q><a href="https://designthinking.ideo.com/faq/how-do-people-define-design-thinking">not a fail-safe approach; nor is it the only approach</a></q>. <a href="lessons/0005-design-thinking-in-product-management.html#evidence">Lesson 5</a> sets out what has been measured and what has not, and the <a href="resources.html#evidence">resources page</a> links the strongest criticism. Judge the method the way you would judge a model: by what it does on cases it has not seen. The assignment is one such case.</p>
+  </div>
+
+  <nav class="pager" aria-label="Related pages">
+    <a class="next" href="lessons/0001-why-design-thinking.html"><span>Start</span>Lesson 1: The right answer to the wrong question</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <p>Design Thinking for Data Scientists: a short course for graduate students.</p>
+    <p>Sources are linked where they are used, and the annotated list is on the <a href="resources.html">Resources</a> page.</p>
+  </div>
+</footer>
+</body>
+</html>

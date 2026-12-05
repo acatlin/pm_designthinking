@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glossary · Design Thinking for Data Scientists</title>
+<meta name="description" content="The vocabulary of design thinking and product discovery, each term with one meaning, its source, and a translation for data scientists.">
+<link rel="stylesheet" href="../assets/css/course.css">
+<script src="../assets/js/course.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="site-title" href="../index.html">Design Thinking <span>for Data Scientists</span></a>
+    <nav aria-label="Site">
+      <ul class="site-nav">
+        <li><a href="../index.html#lessons">Lessons</a></li>
+        <li><a href="../resources.html">Resources</a></li>
+        <li><a href="../assignment.html">Assignment</a></li>
+        <li><a href="../tutor.html">AI tutor</a></li>
+        <li><a href="../reference/cheat-sheet.html">Cheat sheet</a></li>
+        <li><a href="../reference/glossary.html" aria-current="page">Glossary</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="prose">
+  <p class="eyebrow">Reference</p>
+  <h1>Glossary</h1>
+  <p class="lede">Thirty-seven terms, each with one meaning. The lessons, the assignment and the tutor all use them this way, so that a word never shifts under you.</p>
+
+  <nav aria-label="Glossary index">
+    <p class="meta">
+      <a href="#assumption">Assumption</a> ·
+      <a href="#define">Define</a> ·
+      <a href="#delivery">Delivery</a> ·
+      <a href="#design-thinking">Design thinking</a> ·
+      <a href="#discovery">Discovery</a> ·
+      <a href="#diverge-converge">Diverge and converge</a> ·
+      <a href="#double-diamond">Double Diamond</a> ·
+      <a href="#empathize">Empathize</a> ·
+      <a href="#empathy-map">Empathy map</a> ·
+      <a href="#evidence-trail">Evidence trail</a> ·
+      <a href="#extreme-user">Extreme user</a> ·
+      <a href="#feedback-grid">Feedback grid</a> ·
+      <a href="#four-risks">Four product risks</a> ·
+      <a href="#guardrail">Guardrail</a> ·
+      <a href="#how-might-we">How might we</a> ·
+      <a href="#human-centered-design">Human-centered design</a> ·
+      <a href="#ideate">Ideate</a> ·
+      <a href="#insight">Insight</a> ·
+      <a href="#iteration">Iteration</a> ·
+      <a href="#job-statement">Job statement</a> ·
+      <a href="#job-to-be-done">Job to be done</a> ·
+      <a href="#low-fidelity">Low-fidelity</a> ·
+      <a href="#mode">Mode</a> ·
+      <a href="#need">Need</a> ·
+      <a href="#outcome">Outcome</a> ·
+      <a href="#output">Output</a> ·
+      <a href="#point-of-view">Point of view</a> ·
+      <a href="#product-brief">Product brief</a> ·
+      <a href="#prototype">Prototype</a> ·
+      <a href="#proxy-metric">Proxy metric</a> ·
+      <a href="#riskiest-assumption">Riskiest assumption</a> ·
+      <a href="#say-do-gap">Say-do gap</a> ·
+      <a href="#solution-first-brief">Solution-first brief</a> ·
+      <a href="#synthetic-user">Synthetic user</a> ·
+      <a href="#test">Test</a> ·
+      <a href="#three-lenses">Three lenses</a> ·
+      <a href="#wizard-of-oz">Wizard of Oz prototype</a>
+    </p>
+  </nav>
+
+  <p>Quotations marked <q>the guide</q> are from the Stanford d.school's <a href="https://web.stanford.edu/~mshanks/MichaelShanks/files/509554.pdf"><cite>An Introduction to Design Thinking: Process Guide</cite></a>, the six-page source of the five modes.</p>
+
+  <h2 id="the-method">The method</h2>
+  <dl class="glossary">
+    <dt id="design-thinking">Design thinking</dt>
+    <dd>A way of working on a problem that starts with the people who have it. You find out what they do and need, frame the problem, produce many possible answers, and try cheap versions with those people before building anything expensive. A widely quoted definition is Tim Brown's, written at the design firm IDEO: <q><a href="https://designthinking.ideo.com/">a human-centered approach to innovation that draws from the designer’s toolkit to integrate the needs of people, the possibilities of technology, and the requirements for business success</a></q>. There is no single agreed definition, and IDEO itself says the method is <q><a href="https://designthinking.ideo.com/faq/how-do-people-define-design-thinking">not a fail-safe approach; nor is it the only approach</a></q>. <span class="see">See <a href="#mode">mode</a>, <a href="#three-lenses">three lenses</a>, <a href="#discovery">discovery</a>.</span></dd>
+
+    <dt id="human-centered-design">Human-centered design</dt>
+    <dd>Designing from the needs and behaviour of the people who will use the thing, and checking with those people as you go. Often used to mean the same as design thinking. The guide: <q>Empathy is the centerpiece of a human-centered design process.</q></dd>
+
+    <dt id="mode">Mode</dt>
+    <dd>One of the five kinds of work in the d.school's account of design thinking: <a href="#empathize">Empathize</a>, <a href="#define">Define</a>, <a href="#ideate">Ideate</a>, <a href="#prototype">Prototype</a>, <a href="#test">Test</a>. The d.school calls them modes. This course keeps that word, and avoids <q>stage</q>, because you move between them in any order and come back to them. Other sources count differently: the Design Council draws four phases, the Nielsen Norman Group six, IDEO now seven. This course uses the d.school's five. <span class="see">See <a href="#iteration">iteration</a>, <a href="#double-diamond">Double Diamond</a>.</span></dd>
+
+    <dt id="empathize">Empathize</dt>
+    <dd>The mode in which you find out how people do things and why. The guide: <q>the work you do to understand people, within the context of your design challenge</q>. You observe, you engage in conversation, and you watch and listen while someone shows you. It produces notes: what people said and what they did. <span class="see">In data science terms: exploratory analysis of a problem that nobody has recorded yet. See <a href="#say-do-gap">say-do gap</a>, <a href="#extreme-user">extreme user</a>.</span></dd>
+
+    <dt id="define">Define</dt>
+    <dd>The mode in which you make sense of what you found and commit to a problem. The guide: <q>In a word, the Define mode is sensemaking.</q> It produces a <a href="#point-of-view">point of view</a>. The guide makes a claim worth remembering: <q>crafting a more narrowly focused problem statement tends to yield both greater quantity and higher quality solutions</q>.</dd>
+
+    <dt id="ideate">Ideate</dt>
+    <dd>The mode in which you produce many possible answers before judging any of them. The guide calls it <q>going wide</q> and names the one rule every technique shares: <q>deferring judgment – that is, separating the generation of ideas from the evaluation of ideas</q>. It produces a long list, from which you choose a few to try. <span class="see">See <a href="#how-might-we">How might we</a>, <a href="#diverge-converge">diverge and converge</a>.</span></dd>
+
+    <dt id="prototype">Prototype</dt>
+    <dd>As a mode: making something a person can react to. As a thing: a question in physical form. The guide: <q>the iterative generation of artifacts intended to answer questions that get you closer to your final solution</q>, made early to be <q>quick and cheap to make (think minutes and cents)</q>. For a data product the first prototype has no model in it. <span class="see">In data science terms: a baseline, the cheapest thing that could be informative. See <a href="#riskiest-assumption">riskiest assumption</a>, <a href="#wizard-of-oz">Wizard of Oz prototype</a>, <a href="#low-fidelity">low-fidelity</a>.</span></dd>
+
+    <dt id="test">Test</dt>
+    <dd>The mode in which you put a prototype in front of a person and watch. The guide: <q>always prototype as if you know you’re right, but test as if you know you’re wrong</q>. It produces feedback, and often a better <a href="#point-of-view">point of view</a>. A test here measures nothing: it is not an A/B test. It tells you what to build and what would be worth measuring later. <span class="see">See <a href="#feedback-grid">feedback grid</a>.</span></dd>
+
+    <dt id="iteration">Iteration</dt>
+    <dd>Going round again. The guide: <q>Iterate both by cycling through the process multiple times, and also by iterating within a step</q>. It also says the modes are drawn in a line only <q>For simplicity</q>.</dd>
+
+    <dt id="diverge-converge">Diverge and converge</dt>
+    <dd>Two directions of work. Diverging makes options: more people to talk to, more ideas. Converging makes choices: one point of view, one idea to test. Empathize and Ideate diverge; Define and the choice of what to prototype converge. Knowing which the team is doing right now prevents the commonest argument in a meeting, where one person is generating and another is judging. <span class="see">See <a href="#double-diamond">Double Diamond</a>.</span></dd>
+
+    <dt id="double-diamond">Double Diamond</dt>
+    <dd>The UK Design Council's picture of diverging and converging, twice: <a href="https://www.designcouncil.org.uk/resources/the-double-diamond/">Discover, Define, Develop, Deliver</a>. The first diamond finds the right problem and the second the right answer; a member of the original team describes them as <q><a href="https://www.designcouncil.org.uk/resources/the-double-diamond/history-of-the-double-diamond/">designing the right thing</a></q> and <q>designing the thing right</q>. The Council began sharing it in 2004 and says it codified earlier ideas.</dd>
+
+    <dt id="three-lenses">Three lenses</dt>
+    <dd>IDEO's test for an idea, as <a href="https://designthinking.ideo.com/introduction">three questions</a>. Desirability: <q>Are we solving a problem that matters to people?</q> Viability: <q>Can the solution succeed and endure within real-world constraints?</q> Feasibility: <q>Can we build it with today’s technology and capabilities?</q> Data scientists are trained in the third. <span class="see">See <a href="#four-risks">four product risks</a>.</span></dd>
+  </dl>
+
+  <h2 id="understanding-people">Understanding people</h2>
+  <dl class="glossary">
+    <dt id="say-do-gap">Say-do gap</dt>
+    <dd>The difference between what a person tells you and what they do. The guide: <q>Some of the most powerful realizations come from noticing a disconnect between what someone says and what he does.</q> It is the reason to observe as well as ask, and the reason not to ask people to predict their own behaviour.</dd>
+
+    <dt id="extreme-user">Extreme user</dt>
+    <dd>Someone for whom the problem is much worse than usual, or who has built their own way round it. They show plainly what everyone else has learned to put up with. The <a href="https://dschool.stanford.edu/tools/design-thinking-bootleg">d.school Bootleg</a> (card 5): <q>the needs of extreme users often coincide with the needs of a wider population.</q> <span class="see">In data science terms: you are sampling for range, not for representativeness.</span></dd>
+
+    <dt id="empathy-map">Empathy map</dt>
+    <dd>A page divided into boxes for one person: what they said, what they did, and what you infer they think and feel. The first two you observed; the second two are your inferences and should be marked as such. It is a way to unpack notes before looking for an <a href="#insight">insight</a>. The Nielsen Norman Group's <a href="https://www.nngroup.com/articles/empathy-mapping/">guide to empathy mapping</a> gives the test for every note on it: <q>Can I trace this sticky note back to actual research evidence?</q></dd>
+
+    <dt id="synthetic-user">Synthetic user</dt>
+    <dd>A person invented by an AI model and asked questions as if real. The Nielsen Norman Group, after comparing them with its own interviews: <q><a href="https://www.nngroup.com/articles/synthetic-users/">Synthetic users are fake users generated by AI. While there may be a few use cases for them, user research needs real users.</a></q> In this course a simulated person is for rehearsing your questions and is never evidence.</dd>
+
+    <dt id="evidence-trail">Evidence trail</dt>
+    <dd>The chain that lets a reader check a claim: from the product brief back to an insight, from the insight to numbered pieces of evidence, and from each of those to what a real person said or did. The assignment's checker follows this chain. <span class="see">In data science terms: lineage, for claims about people.</span></dd>
+  </dl>
+
+  <h2 id="framing-the-problem">Framing the problem</h2>
+  <dl class="glossary">
+    <dt id="solution-first-brief">Solution-first brief</dt>
+    <dd>A request that names what to build (<q>a model that predicts X</q>) before anyone has checked which problem, and whose, it would solve. Most requests to a data science team arrive in this form. The skill is to work back from the solution to a question about a person.</dd>
+
+    <dt id="proxy-metric">Proxy metric</dt>
+    <dd>A number you can compute, standing in for a thing you care about and cannot compute. Error in predicted ratings stood in for whether people enjoy what they watch in the <a href="https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-1-55838468f429">Netflix Prize</a>. A model can win on the proxy and change nothing that matters. <span class="see">See <a href="#outcome">outcome</a>.</span></dd>
+
+    <dt id="insight">Insight</dt>
+    <dd>A non-obvious reading of <em>why</em> people do what they do, which opens a new way of looking at the problem. An observation is what you saw; an insight is what it means. The guide: <q>Insights don’t often just jump in your lap; rather they emerge from a process of synthesizing information to discover connections and patterns.</q> In the assignment an insight must rest on at least two pieces of evidence.</dd>
+
+    <dt id="need">Need</dt>
+    <dd>Something a person is trying to do: a verb. <q>He needs to reorder with confidence</q> is a need. <q>He needs a forecasting dashboard</q> is a solution in disguise, because a noun has already decided the answer. Writing the need as a verb keeps several different solutions possible.</dd>
+
+    <dt id="point-of-view">Point of view</dt>
+    <dd>The problem statement that the Define mode produces. The guide calls it <q>a meaningful and actionable problem statement</q> made by <q>combining these three elements – user, need, and insight</q>. The d.school's <a href="https://dschool.stanford.edu/tools/the-gift-giving-project">worksheet</a> gives the form: <em>[user] needs a way to [need] because [insight]</em>. <span class="see">In data science terms: a hypothesis about a need, to be tested on people. See <a href="#need">need</a>, <a href="#insight">insight</a>.</span></dd>
+
+    <dt id="how-might-we">How might we</dt>
+    <dd>A question that turns a point of view into a starting place for ideas: <q>How might we let a new runner know that a route is safe before she sets out?</q> The guide describes <q>a list of “How-Might-We . . .?” brainstorming topics that flow from your problem statement</q>. A good one is narrow enough to start from and wide enough to allow more than one answer.</dd>
+  </dl>
+
+  <h2 id="ideas-prototypes-tests">Ideas, prototypes and tests</h2>
+  <dl class="glossary">
+    <dt id="assumption">Assumption</dt>
+    <dd>Something that has to be true for an idea to work, and that nobody has checked. Every idea rests on several: that people want it, that they can use it, that it can be built, that the organisation can live with it.</dd>
+
+    <dt id="riskiest-assumption">Riskiest assumption</dt>
+    <dd>The assumption most likely to be false and most damaging if it is. Test it first, because nothing else matters until it holds. David Bland's <a href="https://www.strategyzer.com/library/how-assumptions-mapping-can-focus-your-teams-on-running-experiments-that-matter">assumptions mapping</a> finds it by placing each assumption on two axes: how important it is, and how much evidence you have. <span class="see">In data science terms: the hypothesis you would most like to falsify first.</span></dd>
+
+    <dt id="low-fidelity">Low-fidelity</dt>
+    <dd>Rough on purpose. The guide says <q>low-resolution</q>: <q>quick and cheap to make (think minutes and cents)</q>. A rough prototype invites criticism; a polished one invites politeness, and tempts its maker to defend it.</dd>
+
+    <dt id="wizard-of-oz">Wizard of Oz prototype</dt>
+    <dd>A prototype in which a person does, out of sight, what the software would do. For a data product: hand-written predictions, or made-up numbers clearly labelled, shown to someone as if a model had produced them. You learn whether the output would be wanted before training anything. It is card 26 of the <a href="https://dschool.stanford.edu/tools/design-thinking-bootleg">d.school Bootleg</a>.</dd>
+
+    <dt id="feedback-grid">Feedback grid</dt>
+    <dd>Four boxes for what you saw in a test: what worked (+), what could be improved (Δ), questions (?), and new ideas (!). The d.school's Bootleg calls it the Feedback Capture Matrix (card 27). Fill it with what the person did and said, not with your interpretation. The assignment's test notes use these four headings.</dd>
+  </dl>
+
+  <h2 id="product-management">Product management</h2>
+  <dl class="glossary">
+    <dt id="discovery">Discovery</dt>
+    <dd>The work of deciding what is worth building, done before and alongside building. Marty Cagan: <q><a href="https://www.svpg.com/dual-track-agile/">quickly generating validated product backlog items</a></q>. Product teams file design thinking under discovery, as one technique among several. <span class="see">See <a href="#delivery">delivery</a>, <a href="../lessons/0005-design-thinking-in-product-management.html">lesson 5</a>.</span></dd>
+
+    <dt id="delivery">Delivery</dt>
+    <dd>The work of building what discovery found worth building, so that it works at scale. Cagan: <q>generating releasable software</q>. Discovery and delivery are two kinds of work done by one team, not two teams.</dd>
+
+    <dt id="four-risks">Four product risks</dt>
+    <dd>Marty Cagan's <a href="https://www.svpg.com/four-big-risks/">list of what can sink a product</a>. Value: will people choose to use it? Usability: can they work out how? Feasibility: can we build it? Business viability: does it work for the business? An accuracy target addresses feasibility only. <span class="see">See <a href="#three-lenses">three lenses</a>.</span></dd>
+
+    <dt id="output">Output</dt>
+    <dd>Something a team ships: a model, a dashboard, a report, a feature. An accuracy score describes an output.</dd>
+
+    <dt id="outcome">Outcome</dt>
+    <dd>What changes because of an output. Teresa Torres: <q><a href="https://www.producttalk.org/outcomes-vs-outputs/">a change in customer behavior or a business result</a></q>. A product brief states an outcome metric, and keeps the model metric as a separate line. <span class="see">See <a href="#guardrail">guardrail</a>, <a href="#proxy-metric">proxy metric</a>.</span></dd>
+
+    <dt id="guardrail">Guardrail</dt>
+    <dd>A measure that must not get worse while you improve the outcome. If the outcome is fewer calls to support, a guardrail might be cancellations.</dd>
+
+    <dt id="product-brief">Product brief</dt>
+    <dd>One page that answers the person who asked. In this course it has six parts: the problem, the evidence, the proposed solution, the success metric with its guardrails, the four risks, and what to test next. It opens with the decision.</dd>
+  </dl>
+
+  <h2 id="jobs-to-be-done">Jobs to Be Done</h2>
+  <dl class="glossary">
+    <dt id="job-to-be-done">Job to be done</dt>
+    <dd>What a person is trying to get done in a particular situation, for which they <q>hire</q> a product, a workaround, another person or nothing at all. Clayton Christensen and his co-authors: <q><a href="https://sloanreview.mit.edu/article/finding-the-right-job-for-your-product/">A “job” is the fundamental problem a customer needs to resolve in a given situation.</a></q> A job belongs to a situation and not to a kind of person, and it has social and emotional sides as well as a functional one. It adds one question to a point of view: what is hired for this job today? <span class="see">See <a href="#job-statement">job statement</a>, <a href="../lessons/0006-jobs-to-be-done.html">lesson 6</a>.</span></dd>
+
+    <dt id="job-statement">Job statement</dt>
+    <dd>A job written down so that no product appears in it. This course uses the job story, a form the product team at Intercom says <q><a href="https://www.intercom.com/blog/accidentally-invented-job-stories/">we invented</a></q>: <em>When [a situation], I want to [do something], so I can [get a result]</em>. A shorter form, from Tony Ulwick, is <q><a href="https://strategyn.com/jobs-to-be-done-template/">Verb + object of the verb + contextual clarifier</a></q>, as in <q>Listen to music while commuting to work.</q> <span class="see">See <a href="#point-of-view">point of view</a>, which starts from a person where a job story starts from a moment.</span></dd>
+  </dl>
+
+  <p class="meta">Sources were read on 5 December 2026. Where a definition has no link, the wording is this course's own.</p>
+
+  <nav class="pager" aria-label="Related pages">
+    <a href="cheat-sheet.html"><span>Reference</span>Cheat sheet</a>
+    <a class="next" href="../index.html#lessons"><span>Back to</span>The six lessons</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <p>Design Thinking for Data Scientists: a short course for graduate students.</p>
+    <p>Sources are linked where they are used, and the annotated list is on the <a href="../resources.html">Resources</a> page.</p>
+  </div>
+</footer>
+</body>
+</html>

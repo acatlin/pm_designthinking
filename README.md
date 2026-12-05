@@ -1,6 +1,6 @@
 # Design Thinking for Data Scientists
 
-A short course for graduate data science students who have never met design thinking: six ten-minute lessons, an assignment done with Claude Code as a teammate, an AI tutor prompt, and a curated list of free sources.
+A short course for graduate data science students who have never met design thinking: six short lessons of ten to twelve minutes each, an assignment done with Claude Code as a teammate, an AI tutor prompt, and a curated list of free sources.
 
 **The site:** https://acatlin.github.io/pm_designthinking/
 
@@ -60,7 +60,7 @@ GitHub Actions runs the same checks on each pull request and publishes the site 
 
 ## Sources
 
-The course quotes and links to its sources and does not re-host them. Every source is listed, with its limits, on the [resources page](https://acatlin.github.io/pm_designthinking/resources.html). The process and its vocabulary follow the Stanford d.school's *An Introduction to Design Thinking: Process Guide*.
+The course quotes and links to its sources and does not re-host them. Every source is listed on the [resources page](https://acatlin.github.io/pm_designthinking/resources.html), the main ones with a note on how far to trust them. The process and its vocabulary follow the Stanford d.school's *An Introduction to Design Thinking: Process Guide*.
 
 The companies, memos and people in the examples are invented, and each page says so.
 

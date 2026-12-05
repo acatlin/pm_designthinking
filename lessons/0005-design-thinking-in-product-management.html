@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 5: Where it fits in product management · Design Thinking for Data Scientists</title>
+<meta name="description" content="How product teams use design thinking: discovery before delivery, four product risks, and outcomes instead of outputs. With a four-risk check you can run on any request for a model.">
+<link rel="stylesheet" href="../assets/css/course.css">
+<script src="../assets/js/course.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="site-title" href="../index.html">Design Thinking <span>for Data Scientists</span></a>
+    <nav aria-label="Site">
+      <ul class="site-nav">
+        <li><a href="../index.html#lessons" aria-current="true">Lessons</a></li>
+        <li><a href="../resources.html">Resources</a></li>
+        <li><a href="../assignment.html">Assignment</a></li>
+        <li><a href="../tutor.html">AI tutor</a></li>
+        <li><a href="../reference/cheat-sheet.html">Cheat sheet</a></li>
+        <li><a href="../reference/glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="prose">
+  <ol class="lesson-steps" aria-hidden="true">
+    <li class="past"></li><li class="past"></li><li class="past"></li><li class="past"></li><li aria-current="step"></li><li></li>
+  </ol>
+  <p class="eyebrow">Lesson 5 of 6 · about 12 minutes</p>
+  <h1>Where it fits in product management</h1>
+  <p class="lede">Product teams rarely say <q>design thinking</q>. They say <em>discovery</em>, and they sort what could go wrong into four risks. Learn those two ideas and you can read a request for a model the way a product manager does.</p>
+
+  <div class="callout win">
+    <p class="callout-title">By the end you can</p>
+    <p>Run a <strong>four-risk check</strong> on any request for a model: say which risk the request already covers, which one nobody has tested, and what the cheapest test of it would be.</p>
+  </div>
+
+  <h2 id="expensive">The expensive way to find out</h2>
+  <p>Marty Cagan of the Silicon Valley Product Group put the central idea of product management in one sentence:</p>
+  <blockquote>
+    <p>Actually building and launching a product idea is generally the slowest, most expensive way to validate the idea.</p>
+    <footer>Marty Cagan, <a href="https://www.svpg.com/dual-track-agile/"><cite>Dual-Track Agile</cite></a> (2012)</footer>
+  </blockquote>
+  <p>Read it again as a data scientist. Gathering the data, training the model and putting it into production, in order to learn whether anyone wanted its output, is the slowest, most expensive way to find out.</p>
+  <p>So product teams split their work into two kinds. <a href="../reference/glossary.html#discovery">Discovery</a> decides what is worth building; in Cagan's words it is about <q>quickly generating validated product backlog items</q>. <a href="../reference/glossary.html#delivery">Delivery</a> is about <q>generating releasable software</q>.<span class="snref"></span><span class="sidenote">Both phrases are from <a href="https://www.svpg.com/dual-track-agile/">Dual-Track Agile</a>. Cagan later dropped that name because it <q>made people focus far too much on process</q>, and now says continuous discovery and continuous delivery.</span> The two run side by side, and the same people do both. Jeff Patton, whom Cagan credits with the name, is blunt about it: <q><a href="https://jpattonassociates.com/dual-track-development/">Two tracks, not two teams</a></q>.</p>
+
+  <figure>
+    <svg class="diagram" viewBox="0 0 480 216" role="img" aria-label="Two parallel tracks of product work. Discovery, on top, holds the five modes, Empathize, Define, Ideate, Prototype and Test, in a loop; most ideas change or die here, cheaply. Delivery, below, is build, ship and measure. What survived a test moves down into delivery, and what real use shows moves back up into discovery.">
+      <defs>
+        <marker id="l5-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path class="arrowhead" d="M0 0L10 5L0 10z"/>
+        </marker>
+      </defs>
+      <text class="t-title" x="1" y="15">Discovery</text>
+      <text class="t-small" x="86" y="15">decide what is worth building</text>
+      <rect class="box" x="0.75" y="24" width="478.5" height="74" rx="6"/>
+      <rect class="m-empathize" x="9" y="36" width="86" height="30" rx="6"/>
+      <text x="52" y="55.5" text-anchor="middle">Empathize</text>
+      <rect class="m-define" x="103" y="36" width="86" height="30" rx="6"/>
+      <text x="146" y="55.5" text-anchor="middle">Define</text>
+      <rect class="m-ideate" x="197" y="36" width="86" height="30" rx="6"/>
+      <text x="240" y="55.5" text-anchor="middle">Ideate</text>
+      <rect class="m-prototype" x="291" y="36" width="86" height="30" rx="6"/>
+      <text x="334" y="55.5" text-anchor="middle">Prototype</text>
+      <rect class="m-test" x="385" y="36" width="86" height="30" rx="6"/>
+      <text x="428" y="55.5" text-anchor="middle">Test</text>
+      <path class="line" d="M428 66V79H52V69" marker-end="url(#l5-arrow)"/>
+      <text class="t-small" x="240" y="92.5" text-anchor="middle">most ideas change or die here, cheaply</text>
+      <path class="line" d="M120 100V146" marker-end="url(#l5-arrow)"/>
+      <text x="129" y="128">what survived a test</text>
+      <path class="line" d="M330 148V102" marker-end="url(#l5-arrow)"/>
+      <text x="339" y="128">what real use shows</text>
+      <rect class="box" x="0.75" y="150" width="478.5" height="62" rx="6"/>
+      <text class="t-title" x="12" y="177">Delivery</text>
+      <text class="t-small" x="12" y="195">build it to work, at scale</text>
+      <rect class="box-plain" x="214" y="166" width="74" height="30" rx="6"/>
+      <text x="251" y="185.5" text-anchor="middle">Build</text>
+      <path class="line" d="M288 181H300" marker-end="url(#l5-arrow)"/>
+      <rect class="box-plain" x="302" y="166" width="74" height="30" rx="6"/>
+      <text x="339" y="185.5" text-anchor="middle">Ship</text>
+      <path class="line" d="M376 181H388" marker-end="url(#l5-arrow)"/>
+      <rect class="box-plain" x="390" y="166" width="74" height="30" rx="6"/>
+      <text x="427" y="185.5" text-anchor="middle">Measure</text>
+    </svg>
+    <figcaption>Two kinds of work, one team. The five <a href="../reference/glossary.html#mode">modes</a> of lessons 2 to 4 are discovery work. The drawing is ours, after the descriptions by Cagan and Patton linked above.</figcaption>
+  </figure>
+
+  <p>Where does design thinking sit in this picture? Cagan chose the word <q>discovery</q> because it does not commit a team to any one method, and he files design thinking under it: <q>An MVP is a discovery technique, as is design thinking, as is customer development, as is ‘Jobs To Be Done.’</q><span class="snref"></span><span class="sidenote">Marty Cagan, <a href="https://www.svpg.com/the-origin-of-product-discovery/">The Origin of Product Discovery</a> (2020). Jobs to Be Done is <a href="0006-jobs-to-be-done.html">lesson 6</a>.</span> Teresa Torres, who coaches product teams in discovery, likewise names design thinking, customer development and the Lean Startup as the philosophies behind <a href="https://www.producttalk.org/rise-modern-product-discovery/">modern product discovery</a>.<span class="snref"></span><span class="sidenote">One line of descent is documented. Torres traces her best-known tool, the <a href="https://www.producttalk.org/opportunity-solution-tree-origin/">opportunity solution tree</a>, to an exercise taught by Bernie Roth of Stanford's d.school.</span></p>
+  <p>When you join a product team, then, nobody will announce the Empathize mode. Someone will ask what the team learned in discovery this week. It is the same work: talk to people, frame the problem, try something cheap, find out.</p>
+
+  <h2 id="four-risks">Three lenses become four risks</h2>
+  <p><a href="0001-why-design-thinking.html">Lesson 1</a> introduced the <a href="../reference/glossary.html#three-lenses">three lenses</a> that IDEO uses: an idea has to be <a href="https://designthinking.ideo.com/">desirable for people, feasible with technology and viable for the organisation</a>. Product managers carry a close relative of that list, with one item split in two. Cagan calls them <a href="https://www.svpg.com/four-big-risks/">the four big risks</a>, and they are worth knowing in his words:</p>
+  <div class="table-wrap">
+    <table>
+      <caption>The <a href="../reference/glossary.html#four-risks">four product risks</a>, and what each means for a model</caption>
+      <thead>
+        <tr><th scope="col">Risk</th><th scope="col">Cagan's question</th><th scope="col">For a data product, ask</th><th scope="col">A cheap test</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Value</th><td><q>whether customers will buy it or users will choose to use it</q></td><td>If the prediction were perfect, would anyone do anything differently?</td><td>Interviews about the last time it happened; a prototype with made-up numbers</td></tr>
+        <tr><th scope="row">Usability</th><td><q>whether users can figure out how to use it</q></td><td>Can a person read the output and know what to do next?</td><td>Watch two people use the prototype without helping them</td></tr>
+        <tr><th scope="row">Feasibility</th><td><q>whether our engineers can build what we need with the time, skills and technology we have</q></td><td>Is there signal in the data? Will it run fast enough, on data we are allowed to use?</td><td>A baseline model on a sample</td></tr>
+        <tr><th scope="row">Viability</th><td><q>whether this solution also works for the various aspects of our business</q></td><td>Is it legal, affordable to run, and something support, sales and the brand can live with?</td><td>Ask legal, finance and support before building, not after</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Cagan assigns owners: the product manager answers for value and viability, the designer for usability, the lead engineer for feasibility. His reason for adding viability is one line: <q>it’s not enough to create a product your customers love; the product must also work for your business</q>.</p>
+  <p>Now look at where your training points you. Signal, generalisation, latency and data quality are all feasibility. <strong>An accuracy target in a brief is a feasibility target.</strong> It is the one risk a request for a model already covers, and usually the only one. The risk that is left untested is value, and value is the risk that design thinking was built to reduce.</p>
+
+  <div class="callout ds">
+    <p class="callout-title">In your language</p>
+    <p>A risk is an assumption that nobody has tested yet. Discovery is a hold-out set for the product idea: you check the idea against people before you fit anything expensive to it. The analogy breaks in one place. A hold-out set gives you a number. Five interviews give you a reason, and tell you what would be worth counting.</p>
+  </div>
+
+  <p class="meta">A caution about the mapping. Setting the lenses beside the risks is our reading; no source we read draws the line in one sentence. Cagan's article does not mention design thinking, and his earlier list was <q>valuable, usable and feasible</q>. Others extend the list: Torres sorts assumptions into desirability, usability, feasibility, viability and <a href="https://www.producttalk.org/assumption-testing/">ethical</a>, and IDEO's own school now adds a fourth factor, <a href="https://www.ideou.com/pages/design-thinking">responsibility</a>.</p>
+
+  <h2 id="outcomes">Outcomes, not outputs</h2>
+  <p>The second habit to borrow is about how success is counted. An <a href="../reference/glossary.html#output">output</a> is something a team ships. An <a href="../reference/glossary.html#outcome">outcome</a>, in Torres's definition, is <q><a href="https://www.producttalk.org/outcomes-vs-outputs/">a change in customer behavior or a business result</a></q>. Cagan describes strong product teams as <q><a href="https://www.svpg.com/product-vs-feature-teams/">focused on and measured by outcomes (rather than output)</a></q>.</p>
+  <p>A model is an output. So is a dashboard, and so is an accuracy score. None of them is a change in what a person does. When you write a brief, give it three lines of measurement, and keep them apart:</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">Line</th><th scope="col">It answers</th><th scope="col">Example: a delivery-time estimate</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Model metric</th><td>Does the model work?</td><td>Mean error of the estimate, in minutes</td></tr>
+        <tr><th scope="row">Outcome metric</th><td>Did anything change for the person?</td><td>Share of orders where the customer contacts support to ask where the food is</td></tr>
+        <tr><th scope="row">Guardrail</th><td>What must not get worse?</td><td>Cancellations after ordering</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The model metric belongs in the brief. It is not the headline. This is the reason the <a href="../assignment.html">assignment</a>'s product brief asks for an outcome metric, guardrails and all four risks.</p>
+
+  <div class="reveal" id="l5-four-risk-check" data-min-chars="120">
+    <p class="reveal-title">Your turn: run the four-risk check</p>
+    <p>An invented request, of a kind you will receive:</p>
+    <blockquote>
+      <p>Our delivery-time estimates are off by six minutes on average. Build a model that gets the error down to four.</p>
+      <footer>Head of Operations, a food-delivery app</footer>
+    </blockquote>
+    <p>Before you read on, write four things: (1) which of the four risks this request already covers; (2) the value assumption hiding in it, as one sentence that could turn out to be false; (3) an outcome metric; (4) the cheapest way to test the assumption.</p>
+    <label for="l5-answer">Your four-risk check</label>
+    <textarea id="l5-answer" rows="7"></textarea>
+    <p class="reveal-hint">The button unlocks once you have written a few sentences. Producing an answer first is what makes the worked one stick.</p>
+    <button type="button" class="button" data-reveal hidden>Compare with a worked answer</button>
+    <div class="reveal-answer">
+      <p><strong>1. Covered: feasibility.</strong> <q>Down to four minutes</q> says what the model should be able to do. Nothing in the request is about a customer.</p>
+      <p><strong>2. Value assumption.</strong> <q>Customers are unhappy because the estimate is inaccurate, and a more accurate estimate would change what they do.</q> It could be false in several ways. Perhaps what angers people is an estimate that keeps moving after they have ordered, or a late order with no warning. A model that is two minutes better on average might touch neither.</p>
+      <p><strong>3. Outcome metric.</strong> The share of orders with a <q>where is my order?</q> contact. Guardrail: cancellations after ordering must not rise.</p>
+      <p><strong>4. Cheapest test.</strong> Ask five customers about the last order that arrived late: when they first looked at the estimate, what they did, what they wished they had known. Read fifty support chats about late orders. Then show two tracking screens with made-up times, one with a single time and one with a range and an early warning, and watch which one people trust. No model is needed for any of it.</p>
+      <p>Yours will differ, and may be better. Check it against three questions. Is your assumption about a person? Could it be false? Does your metric count something a customer does?</p>
+    </div>
+  </div>
+
+  <h2 id="evidence">Is it worth the time? Read the claims as a data scientist would</h2>
+  <p>Sooner or later someone will show you a large number in support of design thinking. Three are in wide circulation. Each is worth tracing to its source, which is a habit you already have.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">The claim</th><th scope="col">What the source describes</th><th scope="col">Who produced it</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Design thinking returns 301% on investment</th><td>A financial model of a hypothetical composite company, built from <q>interviews with four IBM clients and 60 executive survey respondents</q></td><td><a href="https://www.ibm.com/downloads/cas/Z4WBDR8Q">Forrester Consulting, 2018</a>, commissioned by IBM</td></tr>
+        <tr><th scope="row">Design-led companies beat the S&amp;P 500 by 211%</th><td>Ten-year share-price returns of 16 companies chosen by experts as <q>design-centric</q>; the authors call the index <q>a theoretical construction</q></td><td><a href="https://www.dmi.org/page/2015DVIandOTW">Design Management Institute, 2015 results</a>, a trade body</td></tr>
+        <tr><th scope="row">Good design brings 32% more revenue and 56% more shareholder return</th><td>A study of 300 listed companies, as the press reported it. A co-author's own description: <q><a href="https://metropolismag.com/viewpoints/mckinsey-value-design-study-2018/">This is a social science, so every study is one of correlation</a></q></td><td>McKinsey, 2018, which sells design consulting (<a href="https://www.dezeen.com/2018/10/25/good-design-good-for-business-mckinsey-company-report/">Dezeen's report</a>)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>You can name the problems without help: a seller paying for the study, a sample of four, companies picked after their success was known, correlation offered as cause. The better evidence is smaller and more modest.</p>
+  <ul>
+    <li>In an <a href="https://doi.org/10.1016/j.emj.2020.02.002">experiment with 53 teams</a>, those using design thinking produced better product concepts than those using a traditional method <q>in terms of the feasibility, relevance and specificity of concepts, but not the novelty</q>.</li>
+    <li>In a <a href="https://doi.org/10.1111/jpim.12528">study of 247 product development projects</a>, design thinking by the team went with more useful products, and with more novel ones <q>only in familiar contexts</q>.</li>
+    <li>A <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6178900/">review of 24 health-care studies</a> found that <q>Twelve were successful, 11 reported mixed success, and one was not successful</q>, and warned that publication bias had probably flattered the result.</li>
+  </ul>
+  <p>We looked for a meta-analysis of the effect on product or business results and did not find one. So make the modest claim, which is also the defensible one: design thinking is a cheap way to reduce value risk before the expensive work begins, and the evidence so far points to more useful and relevant ideas, not to guaranteed breakthroughs. IDEO, whose definition this course uses, says as much: <q><a href="https://designthinking.ideo.com/faq/how-do-people-define-design-thinking">It’s not a fail-safe approach; nor is it the only approach.</a></q> The full table of evidence and criticism is on the <a href="../resources.html#evidence">Resources</a> page.</p>
+
+  <div class="callout source">
+    <p class="callout-title">Read this next · 3 minutes</p>
+    <p><a href="https://www.svpg.com/four-big-risks/">Marty Cagan, <cite>The Four Big Risks</cite></a> (Silicon Valley Product Group, 2017). About 500 words, and the shortest statement of the framework product managers use every day.</p>
+    <p>With ten more minutes: <a href="https://www.producttalk.org/outcomes-vs-outputs/">Teresa Torres, <cite>Outcomes vs. Outputs</cite></a>. Bear in mind that both authors sell books and training. These are the views of experienced practitioners, not research findings.</p>
+  </div>
+
+  <div class="callout ask">
+    <p class="callout-title">Ask the tutor</p>
+    <p>Anything unclear? Ask. Paste a request you have been handed into the <a href="../tutor.html">AI tutor</a> and say: <q>Quiz me on the four risks for this brief, one at a time, and do not give me the answers.</q> In the assignment kit, type <code>/tutor</code>. The terms on this page are in the <a href="../reference/glossary.html">glossary</a>, and the four risks are on the <a href="../reference/cheat-sheet.html">cheat sheet</a>.</p>
+  </div>
+
+  <section class="quiz" id="quiz" aria-labelledby="quiz-title">
+    <h2 class="quiz-title" id="quiz-title">Check yourself</h2>
+    <p class="quiz-intro">Seven questions, from memory. Two reach back to earlier lessons on purpose. You see why as soon as you answer.</p>
+    <script type="application/json">
+{
+  "id": "lesson-5",
+  "questions": [
+    {
+      "id": "l5-q1",
+      "prompt": "A brief says: raise the churn model's AUC from 0.78 to 0.85. Which of the four product risks does that target address?",
+      "options": ["Value", "Usability", "Feasibility", "Viability"],
+      "answer": 2,
+      "why": "An accuracy target says what the model should be able to do, which is feasibility. It says nothing about whether anyone will act on the scores (value), understand them (usability), or whether acting on them suits the business (viability)."
+    },
+    {
+      "id": "l5-q2",
+      "prompt": "In Cagan's account of a product team, who answers for value risk?",
+      "options": ["The product manager", "The product designer", "The lead engineer", "The data scientist"],
+      "answer": 0,
+      "why": "Cagan gives value and viability to the product manager, usability to the designer and feasibility to the lead engineer. That is who answers for each risk, not who works on it: discovery is done together."
+    },
+    {
+      "id": "l5-q3",
+      "prompt": "Which of these is an outcome and not an output?",
+      "options": ["A dashboard of weekly churn scores", "A model with lower forecast error", "More flagged accounts receive a call", "A report on feature importance scores"],
+      "answer": 2,
+      "why": "An outcome is a change in what people do, or a business result. A dashboard, a model and a report are things a team ships: outputs."
+    },
+    {
+      "id": "l5-q4",
+      "prompt": "What do product teams usually call the work that the five modes describe?",
+      "options": ["Product discovery", "Product delivery", "Sprint planning", "Backlog grooming"],
+      "answer": 0,
+      "why": "Discovery decides what is worth building. Cagan lists design thinking as one discovery technique among several, next to MVPs, customer development and Jobs to Be Done."
+    },
+    {
+      "id": "l5-q5",
+      "prompt": "A slide says design thinking delivers a 301% return on investment. What does the study behind that figure describe?",
+      "options": ["A randomised trial across sixty companies", "A modelled composite built from interviews", "A ten-year index of hand-picked shares", "A meta-analysis of many published experiments"],
+      "answer": 1,
+      "why": "Forrester modelled a hypothetical composite company from interviews with four IBM clients and a survey of 60 executives, in a study IBM paid for. The index of hand-picked shares is the source of a different claim, the 211%."
+    },
+    {
+      "id": "l5-q6",
+      "prompt": "From lesson 3. Which sentence states a need in the sense a point of view uses?",
+      "options": ["He needs a stock forecasting dashboard", "He needs to reorder with confidence", "He needs a faster ordering system", "He needs weekly emails from suppliers"],
+      "answer": 1,
+      "why": "A need is a verb: something the person is trying to do. The other three are nouns, which makes them solutions in disguise."
+    },
+    {
+      "id": "l5-q7",
+      "prompt": "From lesson 4. You have chosen an idea and have one day. What should the prototype be built to do?",
+      "options": ["Test the riskiest assumption cheaply", "Demonstrate the full finished design", "Reach the target model accuracy", "Persuade the stakeholders to commit"],
+      "answer": 0,
+      "why": "A prototype is a question in physical form. Build the least that lets a person react to the assumption most likely to sink the idea."
+    }
+  ]
+}
+    </script>
+    <p class="quiz-fallback">The quiz needs JavaScript. Without it, cover the page and answer from memory: which risk does an accuracy target address, and what is the difference between an output and an outcome?</p>
+  </section>
+
+  <p class="meta">Sources were read on 5 December 2026. Quotations keep the spelling and punctuation of the originals.</p>
+
+  <nav class="pager" aria-label="Related pages">
+    <a href="0004-ideate-prototype-test.html"><span>Lesson 4</span>Ideate, Prototype, Test</a>
+    <a class="next" href="0006-jobs-to-be-done.html"><span>Lesson 6</span>Jobs to Be Done</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <p>Design Thinking for Data Scientists: a short course for graduate students. The food-delivery request on this page is invented.</p>
+    <p>Sources are linked where they are used, and the annotated list is on the <a href="../resources.html">Resources</a> page.</p>
+  </div>
+</footer>
+</body>
+</html>

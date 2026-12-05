@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 6: Jobs to Be Done · Design Thinking for Data Scientists</title>
+<meta name="description" content="Jobs to Be Done asks what a person hires a product to do, and what they use instead. Write a job story, read the four forces, and use both beside a point of view.">
+<link rel="stylesheet" href="../assets/css/course.css">
+<script src="../assets/js/course.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="site-title" href="../index.html">Design Thinking <span>for Data Scientists</span></a>
+    <nav aria-label="Site">
+      <ul class="site-nav">
+        <li><a href="../index.html#lessons" aria-current="true">Lessons</a></li>
+        <li><a href="../resources.html">Resources</a></li>
+        <li><a href="../assignment.html">Assignment</a></li>
+        <li><a href="../tutor.html">AI tutor</a></li>
+        <li><a href="../reference/cheat-sheet.html">Cheat sheet</a></li>
+        <li><a href="../reference/glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="prose">
+  <ol class="lesson-steps" aria-hidden="true">
+    <li class="past"></li><li class="past"></li><li class="past"></li><li class="past"></li><li class="past"></li><li aria-current="step"></li>
+  </ol>
+  <p class="eyebrow">Lesson 6 of 6 · about 12 minutes</p>
+  <h1>Jobs to Be Done</h1>
+  <p class="lede">A point of view starts from a person. Jobs to Be Done starts from a situation, and asks a question the five modes never quite ask: what does this person use today, instead of the thing you want to build?</p>
+
+  <div class="callout win">
+    <p class="callout-title">By the end you can</p>
+    <p>Rewrite a need as a <strong>job story</strong>, and name what your product would be <strong>hired instead of</strong>, including the option of doing nothing.</p>
+  </div>
+
+  <h2 id="milkshake">A milkshake, told carefully</h2>
+  <p>The idea travels with a story, told for years by Clayton Christensen of Harvard Business School. A fast-food chain wanted to sell more milkshakes. It profiled its typical milkshake buyer, asked people who fitted the profile what would make a better one, and made the changes. In <a href="https://www.library.hbs.edu/working-knowledge/clay-christensens-milkshake-marketing">Harvard's own retelling</a>: <q>But alas, milkshake sales did not improve.</q></p>
+  <p>Then a researcher spent a day in one restaurant, writing down who bought a milkshake and when. He found that <q>40 percent of the milkshakes were purchased first thing in the morning, by commuters who ordered them to go</q>. The next morning he asked them why. They had a long, dull drive ahead and wanted not to be hungry by ten. They were in a hurry, in work clothes, with <q>(at most) one free hand</q>. A thick milkshake was tidy, lasted the whole drive, and kept them full until noon.</p>
+  <p>Two things follow, and they are the whole idea. The buyers were not a kind of person. They were anyone in a certain situation. And the milkshake's rivals were not other milkshakes. In <a href="https://hbr.org/podcast/2016/12/the-jobs-to-be-done-theory-of-innovation">Christensen's words</a>, it <q>competes against bananas and donuts and bagels and coffee and Snickers bars</q>.</p>
+
+  <div class="callout ds">
+    <p class="callout-title">Read it as a data scientist</p>
+    <p>This is a parable, and it has the faults of one. In print the company is hidden: <q><a href="https://sloanreview.mit.edu/article/finding-the-right-job-for-your-product/">The descriptions of the product and company in this example have been disguised.</a></q> The morning share is 40% in print and <q>about half</q> when Christensen tells it aloud. The ending is disputed too. On <a href="https://therewiredgroup.com/circuit-breaker-podcast/the-rest-of-the-milkshake-story/">a podcast by Bob Moesta</a>, who says his team did the fieldwork, the usual version is called <q>a very neat, very together story, that doesn’t really have a payoff</q>: a new milkshake did well in a test in about ten restaurants, and the franchisees still turned it down, because the machine took an hour to clean. Keep the idea. Do not offer the story as evidence that the idea works.</p>
+  </div>
+
+  <h2 id="job">A job, and what is hired for it</h2>
+  <p>Christensen and his co-authors define the term in one line:</p>
+  <blockquote>
+    <p>A “job” is the fundamental problem a customer needs to resolve in a given situation.</p>
+    <footer>Christensen, Anthony, Berstell and Nitterhouse, <a href="https://sloanreview.mit.edu/article/finding-the-right-job-for-your-product/"><cite>Finding the Right Job For Your Product</cite></a> (2007)</footer>
+  </blockquote>
+  <p>When people have such a job, the authors say, they <q>hire</q> a product or a service to do it.<span class="snref"></span><span class="sidenote">The article is free to read at MIT Sloan Management Review. The institute that continues Christensen's work now words the idea as progress: <q><a href="https://www.christenseninstitute.org/theory/jobs-to-be-done/">People don’t simply buy or pick products or services; they pull them into their lives to make progress.</a></q></span> Three properties of a <a href="../reference/glossary.html#job-to-be-done">job to be done</a> matter to you.</p>
+  <ul>
+    <li><strong>It belongs to a situation, not to a kind of person.</strong> The commuter at eight and the parent buying a treat at four may be the same man. Age and income can predict who buys. They do not explain why. Christensen: <q>We realized that the causal mechanism behind a purchase is, ‘Oh, I’ve got a job to be done.’</q></li>
+    <li><strong>It is more than a function.</strong> <q><a href="https://www.christenseninstitute.org/theory/jobs-to-be-done/">All Jobs incorporate functional, social, and emotional forces at play in decision-making.</a></q> An analyst who wants a number also wants not to be wrong in front of her manager.</li>
+    <li><strong>Something is already hired for it.</strong> Often that is a spreadsheet, a colleague, or nothing at all. Those are your competitors, whatever the market category says.</li>
+  </ul>
+
+  <h2 id="job-story">Write it as a job story</h2>
+  <p>The handiest way to write a job down comes from the product team at Intercom, who say <q><a href="https://www.intercom.com/blog/accidentally-invented-job-stories/">we invented Job Stories</a></q>. It has three slots:</p>
+  <p class="template">When <span class="slot">a situation</span>, I want to <span class="slot">do something</span>, so I can <span class="slot">get a result</span>.</p>
+  <p>Set one beside a <a href="../reference/glossary.html#point-of-view">point of view</a> for the same finding. An invented example: an analytics team has been asked for <q>a revenue dashboard with drill-down by segment</q>, and has interviewed the people who would use it.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>One finding, written two ways</caption>
+      <thead>
+        <tr><th scope="col"></th><th scope="col">Point of view</th><th scope="col">Job story</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Reads</th><td>A newly promoted analytics lead needs a way to answer <q>why did it move?</q> within minutes, because in her company being slow is forgiven and being wrong in front of the vice-president is not.</td><td>When the weekly revenue number drops and I am asked why before the nine o'clock meeting, I want to see which segment moved and whether the change is real, so I can give an answer I will not have to take back.</td></tr>
+        <tr><th scope="row">Starts from</th><td>A specific person</td><td>A moment you could observe</td></tr>
+        <tr><th scope="row">Carries</th><td>A need and a surprising insight</td><td>A trigger, a motive and what success looks like</td></tr>
+        <tr><th scope="row">Leaves out</th><td>When it happens, and what she does today</td><td>Who she is, and why it matters to her</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Neither is better. Write both. The point of view keeps the person and the surprise in sight. The job story pins down the moment, and the moment tells you when your product has to be there.</p>
+  <p>Then ask the question that gives this lens its edge: <strong>what is hired for this job today?</strong> For the analytics lead it is an export to a spreadsheet, a message to an analyst, or the sentence <q>we are looking into it</q>. The dashboard has to beat all three, and the third costs her nothing.</p>
+  <p>A second school, led by Tony Ulwick, writes jobs more tersely, as <q><a href="https://strategyn.com/jobs-to-be-done-template/">Verb + object of the verb + contextual clarifier</a></q>. His example is <q>Listen to music while commuting to work.</q> Ours would be: explain a change in a business metric to a decision-maker. In this course either form counts as a <a href="../reference/glossary.html#job-statement">job statement</a>. The test is the same for both: no product appears in it.</p>
+
+  <h2 id="forces">Why a better product is not enough</h2>
+  <p>The people who study why customers switch draw <a href="https://jobstobedone.org/radio/unpacking-the-progress-making-forces-diagram/">four forces</a>. <q>Two forces drive change: the push of the current situation and the pull of the new solution.</q> <q>Two forces resist it: the anxiety of the new solution and the habit of the present.</q></p>
+
+  <figure>
+    <svg class="diagram" viewBox="0 0 480 172" role="img" aria-label="Four forces act on a person deciding whether to switch from what she does today to a new product. Two drive the switch: the push of the situation and the pull of the new solution. Two resist it: anxiety of the new solution and the habit of the present.">
+      <defs>
+        <marker id="l6-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path class="arrowhead" d="M0 0L10 5L0 10z"/>
+        </marker>
+      </defs>
+      <rect class="box" x="0.75" y="20" width="112" height="144" rx="6"/>
+      <text class="t-title" x="57" y="84" text-anchor="middle">Today</text>
+      <text class="t-small" x="57" y="103" text-anchor="middle">a spreadsheet,</text>
+      <text class="t-small" x="57" y="118" text-anchor="middle">a colleague,</text>
+      <text class="t-small" x="57" y="133" text-anchor="middle">or nothing</text>
+      <rect class="box" x="367.25" y="20" width="112" height="144" rx="6"/>
+      <text class="t-title" x="423" y="92" text-anchor="middle">New product</text>
+      <text class="t-small" x="423" y="111" text-anchor="middle">the dashboard</text>
+      <text x="240" y="35" text-anchor="middle">Push of the situation</text>
+      <path class="line-strong" d="M124 44H355" marker-end="url(#l6-arrow)"/>
+      <text x="240" y="71" text-anchor="middle">Pull of the new solution</text>
+      <path class="line-strong" d="M124 80H355" marker-end="url(#l6-arrow)"/>
+      <text x="240" y="109" text-anchor="middle">Anxiety of the new solution</text>
+      <path class="line dashed" d="M356 118H125" marker-end="url(#l6-arrow)"/>
+      <text x="240" y="145" text-anchor="middle">Habit of the present</text>
+      <path class="line dashed" d="M356 154H125" marker-end="url(#l6-arrow)"/>
+    </svg>
+    <figcaption>Solid arrows drive a switch; dashed arrows resist it. The four forces are Bob Moesta and Chris Spiek's, from the page linked above. The drawing and the example are ours.</figcaption>
+  </figure>
+
+  <p>A more accurate model adds pull, and nothing else. If the analytics lead does not trust a number she cannot trace, that is anxiety. If she opens her spreadsheet without thinking, that is habit. Either one leaves the dashboard unopened, however good it is. This is the <a href="0005-design-thinking-in-product-management.html#four-risks">value risk</a> of lesson 5 with its reasons spelled out, and it tells you what to test. Show the prototype, then ask what she would stop using.</p>
+
+  <div class="reveal" id="l6-job-story" data-min-chars="120">
+    <p class="reveal-title">Your turn: from a point of view to a job</p>
+    <p>Suppose the savings-bank team from <a href="0002-the-process.html">lesson 2</a> goes back and does the Define work it skipped. From its interview notes it writes this point of view:</p>
+    <blockquote>
+      <p>A graduate in her first job needs a way to know what she can safely spend this week, because her balance looks healthy until the rent goes out.</p>
+    </blockquote>
+    <p>Before you read on, write three things: (1) the same finding as a job story; (2) three things she might hire for this job today, including one that is not software, and the option of doing nothing; (3) one force that would hold her back from switching to the new feature.</p>
+    <label for="l6-answer">Your job story, what is hired today, and one force</label>
+    <textarea id="l6-answer" rows="7"></textarea>
+    <p class="reveal-hint">The button unlocks once you have written a few sentences. Producing an answer first is what makes the worked one stick.</p>
+    <button type="button" class="button" data-reveal hidden>Compare with a worked answer</button>
+    <div class="reveal-answer">
+      <p><strong>1. Job story.</strong> When I am about to pay for something I had not planned, I want to know how much is really mine to spend before payday, so I can say yes or no without doing sums at the till.</p>
+      <p><strong>2. Hired today.</strong> The balance in her banking app, which is what misleads her. A note on her phone, or a spreadsheet she updates when she remembers. A second account that she moves the rent into on payday. A friend who is better with money. Or nothing: she buys it and hopes.</p>
+      <p><strong>3. A force that resists.</strong> Habit: a glance at the balance takes two seconds and she has done it for years. Or anxiety: would she trust a number the bank worked out, and what happens if it is wrong and the rent bounces?</p>
+      <p>Yours will differ. Check it against three questions. Could you watch the moment in your <q>When</q> happen? Is there a product hiding in your <q>I want to</q>? If so, take it out. Did you include doing nothing?</p>
+    </div>
+  </div>
+
+  <h2 id="together">How it fits with design thinking</h2>
+  <p>Jobs to Be Done is not a sixth <a href="../reference/glossary.html#mode">mode</a>. It grew up separately, among people who study innovation and marketing, and product teams treat the two as neighbours: Marty Cagan <a href="https://www.svpg.com/the-origin-of-product-discovery/">lists it beside design thinking</a> as one more technique of <a href="../reference/glossary.html#discovery">discovery</a>. It earns its place at three points.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">Mode</th><th scope="col">What the lens adds</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><span class="mode empathize">Empathize</span></th><td>Interview about one real switch. Ask about the last time the person started using something for this job, or gave something up, and rebuild it in order: what happened first, what they tried, what nearly stopped them. Moesta and Spiek publish <a href="https://jobstobedone.org/radio/the-mattress-interview-part-one/">a full example</a>.</td></tr>
+        <tr><th scope="row"><span class="mode define">Define</span></th><td>Write a job story beside the point of view, and list what is hired today.</td></tr>
+        <tr><th scope="row"><span class="mode test">Test</span></th><td>Design against anxiety and habit, and not only for pull. Ask the tester what they would give up.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The two differ in where they start. Jim Kalbach, who wrote a book on the subject, <a href="https://alistapart.com/article/jobs-to-be-done/">puts it this way</a>: design thinking <q>seeks to gain empathy for the individual as a starting point</q>, while <q>job stories begin with a highlight on the situation and context, not the individual</q>. Whether that makes them partners or rivals depends on whom you ask.</p>
+  <ul>
+    <li><strong>Partners.</strong> The Nielsen Norman Group finds that jobs and personas <q><a href="https://www.nngroup.com/articles/personas-jobs-be-done/">are in fact, quite compatible</a></q>. Ulwick's firm advises: <q><a href="https://strategyn.com/jobs-to-be-done/">Use JTBD/ODI to identify where to focus, then Design Thinking to explore solutions.</a></q> That is also what the firm sells.</li>
+    <li><strong>Rivals.</strong> Alan Klement, writing for Intercom: <q><a href="https://www.intercom.com/blog/using-job-stories-design-features-ui-ux/">Personas are imaginary customers defined by attributes that don’t acknowledge causality.</a></q></li>
+  </ul>
+  <p>Our advice is to use it as a lens inside Define. It will not find the surprise for you. Interviews do that. It will stop you forgetting the spreadsheet.</p>
+
+  <h2 id="limits">Three cautions</h2>
+  <ul>
+    <li><strong>The evidence is stories.</strong> We found cases and practitioners' accounts. We did not find an experiment that compares teams using the lens with teams that do not.</li>
+    <li><strong>Read a seller's numbers closely.</strong> Ulwick's firm advertises <q><a href="https://strategyn.com/outcome-driven-innovation-process/">An innovation process with an 86% success rate</a></q>. The same page gives the basis: <q>Of 21 product launches that used ODI, 18 were rated successful by the sponsoring companies.</q> Twenty-one launches, judged by the companies that paid for them, reported by the seller.</li>
+    <li><strong>There are two schools, and they argue.</strong> One treats a job as progress in a person's life (Christensen, Moesta). The other, Ulwick's Outcome-Driven Innovation, treats it as a task with measurable outcomes that customers rate in a survey. This lesson follows the first. The second deserves a session of its own, and a data scientist will have opinions about its scoring formula.</li>
+  </ul>
+
+  <div class="callout source">
+    <p class="callout-title">Read this next · 8 minutes</p>
+    <p><a href="https://www.library.hbs.edu/working-knowledge/clay-christensens-milkshake-marketing">Carmen Nobel, <cite>Clay Christensen's Milkshake Marketing</cite></a> (Harvard Business School Working Knowledge, 2011). The story and the idea, from the source. Or watch Christensen tell it himself in seven minutes: <a href="https://www.youtube.com/watch?v=Stc0beAxavY"><cite>The Jobs to be Done Theory</cite></a>.</p>
+    <p>With ten more minutes: <a href="https://alistapart.com/article/jobs-to-be-done/">Jim Kalbach, <cite>Jobs To Be Done</cite></a> (A List Apart, 2020), the one free piece we found that sets job stories beside design thinking's need statements. Most writers on this subject sell consulting or courses. Read them as practitioners with a stake.</p>
+  </div>
+
+  <div class="callout ask">
+    <p class="callout-title">Ask the tutor</p>
+    <p>Anything unclear? Ask. Paste your point of view into the <a href="../tutor.html">AI tutor</a> and say: <q>Help me turn this into a job story. Before I write it, ask me what the person uses today.</q> In the assignment kit, type <code>/tutor</code>. The terms on this page are in the <a href="../reference/glossary.html">glossary</a>, and the job story is on the <a href="../reference/cheat-sheet.html">cheat sheet</a>.</p>
+  </div>
+
+  <section class="quiz" id="quiz" aria-labelledby="quiz-title">
+    <h2 class="quiz-title" id="quiz-title">Check yourself</h2>
+    <p class="quiz-intro">Eight questions, from memory. The last three reach back to earlier lessons on purpose. You see why as soon as you answer.</p>
+    <script type="application/json">
+{
+  "id": "lesson-6",
+  "questions": [
+    {
+      "id": "l6-q1",
+      "prompt": "In the milkshake story, what had the morning buyers hired the milkshake to do?",
+      "options": ["Give their children a small treat", "Finish their lunch with something sweet", "Make a long commute less dull", "Reward themselves after a hard day"],
+      "answer": 2,
+      "why": "Commuters with a long drive, one free hand and a wish not to be hungry by ten. The treat for children was a second, afternoon job, which called for a different milkshake."
+    },
+    {
+      "id": "l6-q2",
+      "prompt": "Which sentence is a job story?",
+      "options": ["As an analyst, I want a dashboard so that I can explore revenue.", "When revenue drops, I want to find the reason, so I can respond.", "A new analytics lead needs a way to explain dips because errors cost.", "How might we help an analytics lead explain a dip in revenue quickly?"],
+      "answer": 1,
+      "why": "A job story starts from a situation: When, I want to, so I can. The first option is a user story and already names a product. The third is a point of view. The fourth is a How might we question."
+    },
+    {
+      "id": "l6-q3",
+      "prompt": "A team is building a revenue dashboard. In Jobs to Be Done terms, what does it compete with?",
+      "options": ["Other dashboards with similar features", "Products from the largest vendors", "Tools that cost rather less", "Whatever people use today instead"],
+      "answer": 3,
+      "why": "The competition is everything hired for the same job: a spreadsheet, a message to an analyst, or doing nothing. The milkshake competed with bananas and bagels."
+    },
+    {
+      "id": "l6-q4",
+      "prompt": "Which two forces hold a person back from switching to something new?",
+      "options": ["Anxiety and habit", "Push and pull", "Push and habit", "Pull and anxiety"],
+      "answer": 0,
+      "why": "Push of the situation and pull of the new solution drive a switch. Anxiety of the new solution and habit of the present resist it. A better model adds only pull."
+    },
+    {
+      "id": "l6-q5",
+      "prompt": "A vendor reports an 86% success rate for its innovation method. What is the figure based on?",
+      "options": ["A randomised trial across many firms", "A survey of ten thousand customers", "Twenty-one launches rated by their sponsors", "An audit by an independent regulator"],
+      "answer": 2,
+      "why": "Eighteen of 21 launches were rated successful by the companies that sponsored them, and the vendor reported it. Small, self-rated and self-reported: read it as you would any such number."
+    },
+    {
+      "id": "l6-q6",
+      "prompt": "From lesson 2. In which two modes should a team be diverging?",
+      "options": ["Define and Prototype", "Define and Test", "Prototype and Test", "Empathize and Ideate"],
+      "answer": 3,
+      "why": "Empathize widens what you know about people, and Ideate widens the set of possible answers. Define converges on one problem, and choosing what to prototype converges on one idea."
+    },
+    {
+      "id": "l6-q7",
+      "prompt": "From lesson 4. What is a Wizard of Oz prototype?",
+      "options": ["A model trained on a small sample", "A person secretly does the software's work", "A polished demo shown to senior stakeholders", "A survey asking what users would want"],
+      "answer": 1,
+      "why": "Someone does by hand, out of sight, what the software would do. You learn whether the output is wanted before you train anything."
+    },
+    {
+      "id": "l6-q8",
+      "prompt": "From lesson 5. Which product risk asks whether people will choose to use the thing at all?",
+      "options": ["Value", "Usability", "Feasibility", "Viability"],
+      "answer": 0,
+      "why": "Value is the risk a request for a model usually leaves untested. Asking what is hired today, and what would hold someone back from switching, is a way of testing it."
+    }
+  ]
+}
+    </script>
+    <p class="quiz-fallback">The quiz needs JavaScript. Without it, cover the page and answer from memory: what are the three slots of a job story, and which two forces resist a switch?</p>
+  </section>
+
+  <p class="meta">Sources were read on 5 December 2026. Quotations keep the spelling and punctuation of the originals; the podcast quotation is from a machine-made transcript.</p>
+
+  <nav class="pager" aria-label="Related pages">
+    <a href="0005-design-thinking-in-product-management.html"><span>Lesson 5</span>Where it fits in product management</a>
+    <a class="next" href="../assignment.html"><span>Now use it</span>The assignment</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <p>Design Thinking for Data Scientists: a short course for graduate students. The analytics team and the bank's budgeting team on this page are invented.</p>
+    <p>Sources are linked where they are used, and the annotated list is on the <a href="../resources.html">Resources</a> page.</p>
+  </div>
+</footer>
+</body>
+</html>
