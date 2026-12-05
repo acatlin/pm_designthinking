@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 1: The right answer to the wrong question · Design Thinking for Data Scientists</title>
+<meta name="description" content="Why accurate models end up answering the wrong question: the Netflix Prize, Booking.com and RAND in their own words. What design thinking is and is not, and how to rewrite a solution-first brief as a question about a person.">
+<link rel="stylesheet" href="../assets/css/course.css">
+<script src="../assets/js/course.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="site-title" href="../index.html">Design Thinking <span>for Data Scientists</span></a>
+    <nav aria-label="Site">
+      <ul class="site-nav">
+        <li><a href="../index.html#lessons" aria-current="true">Lessons</a></li>
+        <li><a href="../resources.html">Resources</a></li>
+        <li><a href="../assignment.html">Assignment</a></li>
+        <li><a href="../tutor.html">AI tutor</a></li>
+        <li><a href="../reference/cheat-sheet.html">Cheat sheet</a></li>
+        <li><a href="../reference/glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="prose">
+  <ol class="lesson-steps" aria-hidden="true">
+    <li aria-current="step"></li><li></li><li></li><li></li><li></li><li></li>
+  </ol>
+  <p class="eyebrow">Lesson 1 of 6 · about 10 minutes</p>
+  <h1>The right answer to the wrong question</h1>
+  <p class="lede">Netflix offered a million dollars for a more accurate algorithm, got one, and did not put it into production. This lesson is about how a good model comes to answer the wrong question, and about the first habit that guards against it.</p>
+
+  <div class="callout win">
+    <p class="callout-title">By the end you can</p>
+    <p>Spot a <strong>solution-first brief</strong> and rewrite its first sentence as a question about a person.</p>
+  </div>
+
+  <h2 id="netflix">The winner that was not deployed</h2>
+  <p>In 2006 Netflix announced a prize for predicting film ratings: <q>We offered $1 million to whoever improved the accuracy of our existing system called Cinematch by 10%.</q> What Netflix wanted was better recommendations. What it could score was the error in predicted ratings: <q>we had to come up with a proxy question that was easier to evaluate and quantify</q>.</p>
+  <p>The prize was won. Of the winning ensemble, Netflix wrote:</p>
+  <blockquote>
+    <p>We evaluated some of the new methods offline but the additional accuracy gains that we measured did not seem to justify the engineering effort needed to bring them into a production environment.</p>
+    <footer>Xavier Amatriain and Justin Basilico, <a href="https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-1-55838468f429"><cite>Netflix Recommendations: Beyond the 5 stars (Part 1)</cite></a> (2012)</footer>
+  </blockquote>
+  <p>By then Netflix was streaming, and a predicted rating had become <q>just one of the many components of an effective recommendation system</q>.<span class="snref"></span><span class="sidenote">Every Netflix quotation on this page is from the post named above. Be fair to the prize: two algorithms from an earlier round did go into production.</span></p>
+  <p>Rating error was a <a href="../reference/glossary.html#proxy-metric">proxy metric</a>: a number you can compute, standing in for something you care about and cannot compute.</p>
+
+  <h2 id="evidence">Two more sources, and four numbers to distrust</h2>
+  <p>Booking.com measured the gap. In a <a href="https://doi.org/10.1145/3292500.3330744">peer-reviewed paper</a>, its data scientists compared 23 pairs of models, and set the gain in offline performance against the gain in the business metric as measured in randomised trials. The result: <q>the Pearson correlation is -0.1 with 90% confidence interval (-0.45, 0.27)</q>. Their reading: <q>Offline model performance metrics are only a health check, to make sure the algorithm does what we want to.</q> Their caution: these are one company's models, all aimed at the same business metric, and <q>we do not want to overstate the generality of this result</q>.<span class="snref"></span><span class="sidenote">Lucas Bernardi, Themis Mavridis and Pablo Estevez, <a href="https://www.kdd.org/kdd2019/accepted-papers/view/150-successful-machine-learning-models-6-lessons-learned-at-booking.com">150 Successful Machine Learning Models: 6 Lessons Learned at Booking.com</a> (KDD 2019).</span></p>
+  <p>RAND asked practitioners. In 2023 its researchers interviewed 65 experienced data scientists and engineers about why AI projects fail. The first of five root causes in their <a href="https://www.rand.org/pubs/research_reports/RRA2680-1.html">2024 report</a>: <q>industry stakeholders often misunderstand—or miscommunicate—what problem needs to be solved using AI.</q> Models, it adds, are too often <q>optimized for the wrong metrics</q>. This is what practitioners believe, not a count of failures, and most of them were engineers, which the authors say may tilt the blame towards leadership.<span class="snref"></span><span class="sidenote">The study was paid for by RAND's National Defense Research Institute, which US defence bodies sponsor.</span></p>
+
+  <div class="callout warn">
+    <p class="callout-title">Four numbers this page does not use</p>
+    <p>You will be told that 85%, 87%, <q>more than 80 percent</q> or 95% of AI or data science projects fail. Traced to its source, none is a measured rate of project failure. The 87% rests on one sentence in a <a href="https://venturebeat.com/ai/why-do-87-of-data-science-projects-never-make-it-into-production/">VentureBeat article labelled <q>Partner Content</q></a>, which cites no source and gives two figures in one sentence: <q>why do only 13% of data science projects, or just one out of every 10, actually make it into production?</q> The <q>more than 80 percent</q> is often credited to RAND, whose <a href="https://www.rand.org/pubs/research_reports/RRA2680-1.html">report</a> says <q>By some estimates</q> and cites a <a href="https://fortune.com/2022/07/26/a-i-success-business-sense-aible-sengupta/">magazine profile of a software vendor's chief executive</a>, which names no survey. Ask of such a number what you would ask of a dataset: what was counted, by whom, and out of how many?</p>
+  </div>
+
+  <h2 id="what-it-is">What design thinking is, and is not</h2>
+  <p><a href="../reference/glossary.html#design-thinking">Design thinking</a> is a method for the step these sources point to: finding out what the problem is, and whose. IDEO, a design firm, defines it in the words of Tim Brown, its former chief executive:</p>
+  <blockquote>
+    <p>Design thinking is a human-centered approach to innovation that draws from the designer’s toolkit to integrate the needs of people, the possibilities of technology, and the requirements for business success.</p>
+    <footer>Tim Brown, quoted on IDEO's <a href="https://designthinking.ideo.com/"><cite>designthinking.ideo.com</cite></a></footer>
+  </blockquote>
+  <p>IDEO turns the three things in that sentence into three lenses, each put as a <a href="https://designthinking.ideo.com/introduction">question</a>. An idea has to pass all three.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>The <a href="../reference/glossary.html#three-lenses">three lenses</a></caption>
+      <thead>
+        <tr><th scope="col">An idea must be</th><th scope="col">IDEO's question</th><th scope="col">Asked of a model</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Desirable for people</th><td><q>Are we solving a problem that matters to people?</q></td><td>Would anyone act differently because of its output?</td></tr>
+        <tr><th scope="row">Feasible with technology</th><td><q>Can we build it with today’s technology and capabilities?</q></td><td>Can the data we have reach the accuracy we need?</td></tr>
+        <tr><th scope="row">Viable for the organisation</th><td><q>Can the solution succeed and endure within real-world constraints?</q></td><td>Is it worth what it costs to build and run, and is it lawful?</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Your training covers the middle row. This lesson is about the top one.</p>
+  <p>Three things it is not, all from <a href="https://designthinking.ideo.com/faq/how-do-people-define-design-thinking">IDEO's own page of definitions</a>. Not decoration: it <q>means more than just paying attention to aesthetics or developing physical products</q>. Not a guarantee: <q>It’s not a fail-safe approach; nor is it the only approach.</q> Not one agreed thing: <q>There’s no one definition of design thinking.</q> This course teaches the Stanford d.school's version, which <a href="0002-the-process.html">lesson 2</a> sets out.</p>
+
+  <h2 id="brief">The solution-first brief</h2>
+  <p>A process guide from your own field saw this coming. <a href="https://www.kde.cs.uni-kassel.de/wp-content/uploads/lehre/ws2012-13/kdd/files/CRISPWP-0800.pdf">CRISP-DM</a> (2000) tells the analyst to find out first <q>what the client really wants to accomplish</q>. Neglect that, it warns, and you may <q>expend a great deal of effort producing the right answers to the wrong questions</q>.<span class="snref"></span><span class="sidenote">The link is to a university's copy of the guide (see page 16). We found no official host for it.</span></p>
+  <p>The request you are handed may not say what the client really wants. It often arrives as a <a href="../reference/glossary.html#solution-first-brief">solution-first brief</a>: one that names what to build (<q>a model that predicts X</q>) before anyone has checked which problem, and whose, it would solve. Three signs give it away:</p>
+  <ul>
+    <li>it names an output: a model, a score, a dashboard;</li>
+    <li>its only measure of success is a model metric;</li>
+    <li>no person appears in it doing anything.</li>
+  </ul>
+  <p>The first move is small. Rewrite the first sentence of the brief as a question about a person: who is in the situation, what are they trying to do, and what gets in the way? You are not refusing the request. You are finding out what it is for.</p>
+
+  <div class="callout ds">
+    <p class="callout-title">In your language</p>
+    <p>A solution-first brief is a specification with an untested hypothesis inside it: if this output existed, someone would act differently and be better off. The accuracy target is a proxy for that benefit. The analogy stops here: unlike most of your hypotheses, this one cannot be tested offline. No hold-out set records what people would do with your output. You have to go and ask them.</p>
+  </div>
+
+  <div class="reveal" id="l1-rewrite-the-brief" data-min-chars="120">
+    <p class="reveal-title">Your turn: rewrite the first sentence</p>
+    <p>An invented request, of a kind you will receive:</p>
+    <blockquote>
+      <p>Build a model that predicts which patients will miss their appointments, so that we can overbook those slots. Aim for an AUC of 0.8.</p>
+      <footer>Operations Director, a hospital outpatient clinic</footer>
+    </blockquote>
+    <p>Before you read on, write two things: (1) the first sentence again, as a question about a person; (2) two things you would want to find out before fitting a model.</p>
+    <label for="l1-answer">Your question, and two things to find out</label>
+    <textarea id="l1-answer" rows="6"></textarea>
+    <p class="reveal-hint">The button unlocks once you have written a few sentences. Producing an answer first is what makes the worked one stick.</p>
+    <button type="button" class="button" data-reveal hidden>Compare with a worked answer</button>
+    <div class="reveal-answer">
+      <p><strong>One good rewrite.</strong> <q>What stops a patient who has booked an appointment at this clinic from turning up, or from cancelling in time?</q></p>
+      <p><strong>Why it is good.</strong> It is about a person, the patient, and not about a model. It asks about something that has happened, which people can describe to you. It leaves the answer open: a reminder, a way to cancel by text message, different hours, or the model after all. And it brings a second person into view: if an overbooked slot is wrong and both patients arrive, someone waits, and the brief has no measure for that.</p>
+      <p><strong>Two things to find out.</strong> First, why people miss: ask a few patients who missed an appointment recently what happened that week. If most of them tried to cancel and could not get through, the answer is not a prediction. Second, what would happen to a score: who would act on it, and which patients would be flagged most often?</p>
+      <p>Yours will differ, and may be better. Check it against three questions. Is your sentence about a person? Is the model absent from it? Could you start answering it this week by talking to someone?</p>
+    </div>
+  </div>
+
+  <div class="callout source">
+    <p class="callout-title">Read this next · 10 minutes</p>
+    <p><a href="https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-1-55838468f429">Xavier Amatriain and Justin Basilico, <cite>Netflix Recommendations: Beyond the 5 stars (Part 1)</cite></a> (Netflix Technology Blog, 2012). The owner of the problem explains why the prize-winning ensemble was not put into production. Bear in mind that it is a company writing about itself, and about its system as it was in 2012.</p>
+    <p>With 16 more minutes: <a href="https://www.ted.com/talks/tricia_wang_the_human_insights_missing_from_big_data">Tricia Wang, <cite>The human insights missing from big data</cite></a> (a TEDxCambridge talk, 2016). It is a first-person account, and it gives no source for its statistics or for its own Netflix story: take the argument and leave the numbers.</p>
+  </div>
+
+  <div class="callout ask">
+    <p class="callout-title">Ask the tutor</p>
+    <p>Anything unclear? Ask. Type a request for a model, real or made up, into the <a href="../tutor.html">AI tutor</a> and say: <q>Is this a solution-first brief? Ask me questions until I can rewrite its first sentence as a question about a person, and do not write it for me.</q> In the assignment kit, type <code>/tutor</code>. The terms on this page are in the <a href="../reference/glossary.html">glossary</a>, and the templates for later lessons are on the <a href="../reference/cheat-sheet.html">cheat sheet</a>.</p>
+  </div>
+
+  <section class="quiz" id="quiz" aria-labelledby="quiz-title">
+    <h2 class="quiz-title" id="quiz-title">Check yourself</h2>
+    <p class="quiz-intro">Six questions, from memory. You see why as soon as you answer.</p>
+    <script type="application/json">
+{
+  "id": "lesson-1",
+  "questions": [
+    {
+      "id": "l1-q1",
+      "prompt": "Which of these requests is a solution-first brief?",
+      "options": ["Build a classifier that flags late invoices", "Find out why customers pay invoices late", "Learn how clerks choose invoices to chase", "Ask what suppliers do when payment stalls"],
+      "answer": 0,
+      "why": "It names what to build before anyone has checked which problem, and whose, the classifier would solve. The other three ask what people do, and why."
+    },
+    {
+      "id": "l1-q2",
+      "prompt": "A news site cannot measure whether readers found what they needed, so the team optimises click-through rate. What is click-through rate here?",
+      "options": ["A proxy metric", "A business objective", "A desirability lens", "A feasibility test"],
+      "answer": 0,
+      "why": "A proxy metric is a number you can compute, standing in for something you care about and cannot compute. It can improve while the thing it stands for stays where it was."
+    },
+    {
+      "id": "l1-q3",
+      "prompt": "Why did Netflix not put the prize-winning ensemble into production?",
+      "options": ["The accuracy gain did not justify the engineering effort", "The winning team refused to share its source code", "The ensemble performed worse than Cinematch on new data", "The company had stopped recommending films to its members"],
+      "answer": 0,
+      "why": "Netflix wrote that the extra accuracy did not seem to justify the engineering effort, and that its focus had shifted by then. Two algorithms from an earlier round did go into production."
+    },
+    {
+      "id": "l1-q4",
+      "prompt": "Booking.com compared 23 pairs of models and reported a lack of correlation between two quantities. Which two?",
+      "options": ["Offline performance gain and business value gain", "Offline accuracy and online accuracy of models", "Training set size and offline performance gain", "Model complexity and latency in live serving"],
+      "answer": 0,
+      "why": "A better offline score did not predict a better business result. The authors stress that the finding is about gains, not about offline against online performance, and that it comes from one company."
+    },
+    {
+      "id": "l1-q5",
+      "prompt": "A team shows that its model reaches the accuracy target, and finance confirms that it is cheap to run. Which lens has nobody looked through yet?",
+      "options": ["Desirability", "Feasibility", "Viability", "Scalability"],
+      "answer": 0,
+      "why": "Accuracy is feasibility and running cost is viability; scalability is not one of the three lenses. Nobody has asked whether the problem matters to the people it is meant for, which is desirability."
+    },
+    {
+      "id": "l1-q6",
+      "prompt": "A brief begins: “Build a model that predicts which machines will fail.” Which rewrite turns it into a question about a person?",
+      "options": ["What does a technician do when a machine stops?", "Which sensor readings best predict that a machine fails?", "How accurate must the model be before we ship?", "How much failure data do we hold for training?"],
+      "answer": 0,
+      "why": "Its subject is a person doing something, and you can start answering it by watching and asking. The other three are questions about the model or the data."
+    }
+  ]
+}
+    </script>
+    <p class="quiz-fallback">The quiz needs JavaScript. Without it, cover the page and answer from memory: what is a proxy metric, and which three signs give a solution-first brief away?</p>
+  </section>
+
+  <p class="meta">Sources were read on 5 December 2026. Quotations keep the spelling and punctuation of the originals.</p>
+
+  <nav class="pager" aria-label="Related pages">
+    <a href="../index.html"><span>Back to</span>Home</a>
+    <a class="next" href="0002-the-process.html"><span>Lesson 2</span>Five modes, and why they loop</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <p>Design Thinking for Data Scientists: a short course for graduate students. The hospital request on this page is invented.</p>
+    <p>Sources are linked where they are used, and the annotated list is on the <a href="../resources.html">Resources</a> page.</p>
+  </div>
+</footer>
+</body>
+</html>

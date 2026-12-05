@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resources · Design Thinking for Data Scientists</title>
+<meta name="description" content="An annotated list of free readings, videos, papers, tools and communities on design thinking for data scientists, each with a time, a reason to open it and a note on how far to trust it.">
+<link rel="stylesheet" href="assets/css/course.css">
+<script src="assets/js/course.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="site-title" href="index.html">Design Thinking <span>for Data Scientists</span></a>
+    <nav aria-label="Site">
+      <ul class="site-nav">
+        <li><a href="index.html#lessons">Lessons</a></li>
+        <li><a href="resources.html" aria-current="page">Resources</a></li>
+        <li><a href="assignment.html">Assignment</a></li>
+        <li><a href="tutor.html">AI tutor</a></li>
+        <li><a href="reference/cheat-sheet.html">Cheat sheet</a></li>
+        <li><a href="reference/glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="prose">
+  <p class="eyebrow">Annotated list</p>
+  <h1>What to read, watch and use</h1>
+  <p class="lede">Every item here is free. Each comes with a time, a reason to open it, and a note on who made it and how far to trust it. If you have an hour, start with the first section.</p>
+
+  <nav aria-label="On this page">
+    <ul>
+      <li><a href="#start">If you only have an hour</a></li>
+      <li><a href="#method">The method, from its sources</a></li>
+      <li><a href="#videos">Videos</a></li>
+      <li><a href="#data-science">For data scientists</a></li>
+      <li><a href="#product">In product management</a></li>
+      <li><a href="#methods">Methods and templates by mode</a></li>
+      <li><a href="#ai">AI in the design process</a></li>
+      <li><a href="#jtbd">Jobs to Be Done</a></li>
+      <li><a href="#evidence">Evidence and criticism</a></li>
+      <li><a href="#communities">Where to practise with other people</a></li>
+      <li><a href="#also-cited">Also cited in the lessons</a></li>
+    </ul>
+  </nav>
+
+  <h2 id="start">If you only have an hour</h2>
+  <p>Six items, about an hour in all. In order: the method, a short explainer, a story, the case for data scientists, the product view, and the strongest attack.</p>
+  <ul class="resource-list">
+    <li>
+      <h3><a href="https://web.stanford.edu/~mshanks/MichaelShanks/files/509554.pdf">An Introduction to Design Thinking: Process Guide</a></h3>
+      <p>The pre-class reading, and the source of the quiz. Six pages set out the five <a href="reference/glossary.html#mode">modes</a> (Empathize, Define, Ideate, Prototype, Test): what each is, why it matters and how to do it. Its best line is a rule a data scientist can live by: <q>always prototype as if you know you’re right, but test as if you know you’re wrong</q>. It gives no definition, no business case and no history; the rest of this page fills those gaps. The file sits in a Stanford faculty member's web space, not on the d.school site. If the link fails, use the <a href="https://web.archive.org/web/20230802122735/https://dschool-old.stanford.edu/sandbox/groups/designresources/wiki/36873/attachments/74b3d/ModeGuideBOOTCAMP2010L.pdf">archived copy of the original d.school file</a>, which has the same text.</p>
+      <p class="meta"><span class="tag pick">Start here</span> <span class="tag">Reading</span> about 14 min · Stanford d.school, 2010 · no licence stated, so link to it rather than copying it</p>
+    </li>
+    <li>
+      <h3><a href="https://www.youtube.com/watch?v=6lmvCqvmjfE">Design Thinking 101 (video)</a></h3>
+      <p>Sarah Gibbons of the Nielsen Norman Group defines design thinking as a mindset first and a process second, and names the qualitative methods behind Empathize: interviews, direct observation, contextual inquiry, diary studies. It is honest about novelty: <q>Now, nothing in Design Thinking is new.</q> It counts six steps, not five, because it adds Implement.</p>
+      <p class="meta"><span class="tag pick">Start here</span> <span class="tag">Video</span> 3 min (3:17) · Nielsen Norman Group, 2019 · free; human captions; the description links to paid training</p>
+    </li>
+    <li>
+      <h3><a href="https://www.youtube.com/watch?v=jajduxPD6H4">Doug Dietz, Transforming healthcare for children and their families</a></h3>
+      <p>The empathy story, told by the engineer it happened to. Dietz, a principal designer at GE Healthcare, watches a girl of about seven freeze at the door of the scanner room he was proud of. What follows is a brainstorm at a day-care centre, children's museum staff and a child life specialist as co-designers, pilot rooms, and a new measure of success. Short of time? Watch 1:51 to 3:57 and 12:58 to 13:35. His numbers are soft and differ from other tellings, so take it as a story, not data. The last item in this section attacks this very case.</p>
+      <p class="meta"><span class="tag pick">Start here</span> <span class="tag">Video</span> 20 min (19:47) · TEDxSanJoseCA, 2012 · free; automatic captions only</p>
+    </li>
+    <li>
+      <h3><a href="https://blog.acolyer.org/2019/10/07/150-successful-machine-learning-models/">Adrian Colyer, summary of “150 Successful Machine Learning Models: 6 Lessons Learned at Booking.com”</a></h3>
+      <p>A plain summary of a paper by data scientists who tested about 150 models with users in randomised trials. Their finding, in Colyer's words: <q>model performance is not the same as business performance</q>. That wording is his paraphrase, not the paper's. The paper itself is in the <a href="#data-science">section for data scientists</a>.</p>
+      <p class="meta"><span class="tag pick">Start here</span> <span class="tag">Reading</span> about 7 min · Adrian Colyer, the morning paper, 2019 · free to read</p>
+    </li>
+    <li>
+      <h3><a href="https://www.svpg.com/four-big-risks/">Marty Cagan, The Four Big Risks</a></h3>
+      <p>The check product managers run on every idea: will people want it (value), can they use it (usability), can we build it (feasibility), and does it work for the business (viability). About 500 words. <q>it’s not enough to create a product your customers love; the product must also work for your business</q>. Experienced opinion, not research, from a firm that sells workshops; see the <a href="reference/glossary.html#four-risks">glossary entry</a>.</p>
+      <p class="meta"><span class="tag pick">Start here</span> <span class="tag">Reading</span> about 3 min · Silicon Valley Product Group, 2017 · free to read</p>
+    </li>
+    <li>
+      <h3><a href="https://www.youtube.com/watch?v=_raleGrTdUg">Natasha Jen, Design Thinking is Bullsh*t</a></h3>
+      <p>A widely watched attack, from a partner at the design studio Pentagram, argued from craft. The five-hexagon diagram leaves out critique, design has shrunk to sticky notes, and the showcase results, the GE scanner among them, look ordinary to her. Her demand is one you can take seriously: show the evidence. Note one slip: her history slide calls the design researcher Nigel Cross a journalist. Her later qualification is under <a href="#evidence">Evidence and criticism</a>.</p>
+      <p class="meta"><span class="tag pick">Start here</span> <span class="tag">Video</span> 13 min (13:27) · 99U, talk given in 2017, uploaded 2018 · free; human captions; strong language in the title</p>
+    </li>
+  </ul>
+
+  <h2 id="method">The method, from its sources</h2>
+  <p>Where the five modes and the diagrams come from, in the words of the people who drew them, with what each source gets wrong.</p>
+  <ul class="resource-list">
+    <li>
+      <h3><a href="https://web.stanford.edu/~mshanks/MichaelShanks/files/509554.pdf">An Introduction to Design Thinking: Process Guide</a></h3>
+      <p>The five modes in the d.school's own words; the pre-class reading, described in the first section.</p>
+      <p class="meta"><span class="tag">Reading</span> about 14 min · Stanford d.school, 2010 · no licence stated</p>
+    </li>
+    <li>
+      <h3><a href="https://dschool.stanford.edu/tools/design-thinking-bootleg">Design Thinking Bootleg</a></h3>
+      <p>The d.school's deck of 38 method cards, each colour-coded to the five modes: <q>It’s a deck of cards, so you can start wherever you want.</q> It is the licensed source for most short exercises a course needs, and the <a href="#methods">methods section</a> lists the cards by mode. It has no empathy map card and no list of brainstorming rules. The PDF runs to 90 pages.</p>
+      <p class="meta"><span class="tag">Tool</span> about 36 min end to end, about 2 min a card · Stanford d.school, 2018 · CC BY-NC-SA 4.0</p>
+    </li>
+    <li>
+      <h3><a href="https://designthinking.ideo.com/">IDEO, The home of design thinking</a></h3>
+      <p>The source of a widely quoted definition, Tim Brown's, and of the <a href="reference/glossary.html#three-lenses">three lenses</a>: what is desirable for people, viable for organisations and feasible with technology. The firm is candid about its part. From <a href="https://designthinking.ideo.com/introduction">its introduction page</a>: <q>IDEO didn’t invent design thinking, but we’ve helped make it more accessible through our work, our teaching, and the tools we’ve shared with others.</q> Its process page counts seven phases, not five, and says the process is not linear. The site is also a shop window for IDEO's paid courses.</p>
+      <p class="meta"><span class="tag">Reading</span> about 7 min for the home, introduction, process and FAQ pages · IDEO · free to read</p>
+    </li>
+    <li>
+      <h3><a href="https://www.designcouncil.org.uk/resources/the-double-diamond/">Design Council, The Double Diamond</a></h3>
+      <p>The clearest picture of diverging and converging: discover and define the right problem, then develop and deliver the right solution. It maps onto the product split between <a href="reference/glossary.html#discovery">discovery</a> and <a href="reference/glossary.html#delivery">delivery</a>. The tagline, <q>A universally accepted depiction of the design process.</q>, is the Council's own claim. Its history page is modest about the origin. Richard Eisermann, who led the team: <q><a href="https://www.designcouncil.org.uk/resources/the-double-diamond/history-of-the-double-diamond/">What we did with the Double Diamond was codify it, rename the steps and popularise it. It was important work, but we were certainly standing on the shoulders of giants.</a></q></p>
+      <p class="meta"><span class="tag">Reading</span> about 2 min, plus about 10 min for the history · Design Council (UK), model from 2003 to 2004 · CC BY 4.0</p>
+    </li>
+    <li>
+      <h3><a href="https://www.nngroup.com/articles/design-thinking/">Design Thinking 101</a></h3>
+      <p>The shortest reputable overview, with a six-phase diagram grouped as understand, explore and materialise. It adds Implement as a sixth phase and calls it the most important and most often forgotten, which suits people who ship products. Skip its history section: its claims that Charles and Ray Eames practised in the early 1900s and that IDEO coined the term are contradicted by other sources, IDEO's own site among them.</p>
+      <p class="meta"><span class="tag">Reading</span> about 7 min · Sarah Gibbons, Nielsen Norman Group, 2016, reviewed 2026 · free to read</p>
+    </li>
+    <li>
+      <h3><a href="https://dschool.stanford.edu/stories/lets-stop-talking-about-the-design-process">Carissa Carter, Let's Stop Talking About THE Design Process</a></h3>
+      <p>The d.school's academic director on the five hexagons the d.school made famous: <q>The problem with the hexagons is that they’ve created THE design process, and that sounds grand and all encompassing, but in reality they are just a first recipe</q>. She still starts beginners on a process, as this course does: <q>So, while I think it often makes sense to introduce first-timers to design by following a process, remember that it’s not THE process.</q> Read it after the Process Guide, not before.</p>
+      <p class="meta"><span class="tag">Reading</span> about 7 min · Stanford d.school, 2025 · free to read</p>
+    </li>
+    <li>
+      <h3><a href="https://ssir.org/articles/entry/design_thinking_for_social_innovation">Tim Brown and Jocelyn Wyatt, Design Thinking for Social Innovation</a></h3>
+      <p>The fullest free overview by its proponents: what it is, where the name came from, and three overlapping spaces (inspiration, ideation, implementation) instead of five modes. <q>The design thinking process is best thought of as a system of overlapping spaces rather than a sequence of orderly steps.</q> It opens with a clean-water plant near Hyderabad that a woman does not use, because its container and payment plan do not fit her life. The cases are from the social sector in 2009. The web page is metered; the <a href="https://ssir.org/images/articles/2010WI_Features_WyattBrown_New.pdf">PDF</a> needs no sign-up.</p>
+      <p class="meta"><span class="tag">Reading</span> about 18 min · Stanford Social Innovation Review, Winter 2010 · free PDF</p>
+    </li>
+  </ul>
+
+  <h2 id="videos">Videos</h2>
+  <p>Eight picks, with the cautions that come with them. They count the steps differently: the d.school has five, NN/g six and IDEO U seven, and the GV sprint runs over five days. Other explainers count three or four. This course uses the d.school's five <a href="reference/glossary.html#mode">modes</a>; treat the others as different drawings of the same loop.</p>
+  <ul class="resource-list">
+    <li>
+      <h3><a href="https://www.nngroup.com/videos/design-thinking/">Design Thinking 101 (video), on NN/g's site</a></h3>
+      <p>The three-minute explainer from the first section, on its publisher's own page.</p>
+      <p class="meta"><span class="tag">Video</span> 3 min · Nielsen Norman Group, 2019 · free; human captions</p>
+    </li>
+    <li>
+      <h3><a href="https://www.youtube.com/watch?v=McTh-xzxfRE">The Design Thinking Process Broken Down Step-by-Step</a></h3>
+      <p>The best single overview under half an hour, with a chapter for each of IDEO's seven phases and plenty of checkable detail. Its examples are mostly hypothetical (a hospital, a medication app), so pair it with a real story. The companion article, <a href="https://www.ideou.com/blogs/inspiration/design-thinking-process">The 7 Steps of the Design Thinking Process</a>, confirms the phase names in writing. IDEO U sells a certificate, and the description links to it.</p>
+      <p class="meta"><span class="tag">Video</span> 14 min (14:19) · IDEO U, 2025 · free; automatic captions only</p>
+    </li>
+    <li>
+      <h3><a href="https://www.youtube.com/watch?v=jajduxPD6H4">Doug Dietz at TEDxSanJoseCA</a></h3>
+      <p>The empathy story from the first section; play 1:51 to 3:57 and 12:58 to 13:35 if time is short.</p>
+      <p class="meta"><span class="tag">Video</span> 20 min (19:47) · TEDx Talks, 2012 · free; automatic captions only</p>
+    </li>
+    <li>
+      <h3>ABC Nightline, “The Deep Dive” (1999)</h3>
+      <p>The classic film of a whole project on camera: an IDEO team redesigns the shopping trolley in five days, from watching shoppers and staff to a brainstorm with rules on the wall, mock-ups and a combined prototype. It also shows the moment the leaders override the team. Only unofficial uploads exist and ABC owns the footage, so it is not linked here. Ask your library whether it licenses <cite>The Deep Dive: One Company's Secret Weapon for Innovation</cite>. For an official film of the same kind of work, watch ABC News, <a href="https://www.youtube.com/watch?v=-PyY94ssSww">Embrace Infant Warmer Could Save Lives</a> (6:04, 2011, automatic captions): Stanford students go to India, learn that most babies who need incubators are far from hospitals, try and reject <q>dozens of models</q>, and test the result with village mothers.</p>
+      <p class="meta"><span class="tag">Video</span> 22 min · ABC News, 1999 · no official copy online</p>
+    </li>
+    <li>
+      <h3><a href="https://www.youtube.com/watch?v=_raleGrTdUg">Natasha Jen, Design Thinking is Bullsh*t</a></h3>
+      <p>The critique from the first section; her written version and her later qualification are under <a href="#evidence">Evidence and criticism</a>.</p>
+      <p class="meta"><span class="tag">Video</span> 13 min (13:27) · 99U, uploaded 2018 · free; human captions</p>
+    </li>
+    <li>
+      <h3><a href="https://www.youtube.com/watch?v=5lhAhV6eBJs">Michael Radwin, Data Science + Design Thinking</a></h3>
+      <p>Intuit's vice-president of data science on machine-learning products where a good model was not enough. In the Mint overdraft case a high-precision model changed nothing until the message did; in his words, as the automatic captions give them, <q>better design actually led to a bigger improvement than tweaking the model and making the data science better</q>. In the TurboTax case filers distrusted an instant answer until they had answered five simple questions. Stop at 18:59, where the questions from the audience start. The results are the company's own.</p>
+      <p class="meta"><span class="tag">Video</span> 19 min of 26:20 · Open Data Science Conference channel, uploaded 2019 · free; automatic captions only</p>
+    </li>
+    <li>
+      <h3><a href="https://www.youtube.com/watch?v=Stc0beAxavY">Clay Christensen: The Jobs to be Done Theory</a></h3>
+      <p>Christensen tells the milkshake story himself. Profiling the typical customer and asking customers how to improve the milkshake changed nothing; watching people and asking what they had hired instead did. The figures change between his tellings, so take it as a parable, not a dataset. It is an excerpt from a marketing course, and it does not credit Bob Moesta, whom the Christensen Institute names as co-developer of the theory. Background is in the <a href="#jtbd">Jobs to Be Done section</a>.</p>
+      <p class="meta"><span class="tag">Video</span> 7 min (7:10) · HubSpot Marketing, 2019 · free; human captions</p>
+    </li>
+    <li>
+      <h3><a href="https://www.youtube.com/watch?v=16p9YRF0l-g&amp;t=370s">David Kelley, How to build your creative confidence (6:10 to 8:55)</a></h3>
+      <p>The same scanner story in under three minutes, told by IDEO's founder: a proud engineer, a frightened child, and a problem reframed from the machine to the experience. Stop before <q>Doug's story takes place in a hospital.</q> His sedation figures are second-hand and approximate, and they differ from Dietz's own, so present them as his account. On <a href="https://www.ted.com/talks/david_kelley_how_to_build_your_creative_confidence">ted.com</a> the clip runs from 5:55 to 8:40.</p>
+      <p class="meta"><span class="tag">Video</span> 3 min (2:45) · TED, 2012 · free; human captions</p>
+    </li>
+  </ul>
+
+  <h2 id="data-science">For data scientists</h2>
+  <p>Written by and for people who build models. The thread running through them: the number a model can win on is a <a href="reference/glossary.html#proxy-metric">proxy</a>, and whether it helps a person is a separate question, answered by looking at use.</p>
+  <ul class="resource-list">
+    <li>
+      <h3><a href="https://www.kdd.org/kdd2019/accepted-papers/view/150-successful-machine-learning-models-6-lessons-learned-at-booking.com">Bernardi, Mavridis and Estevez, 150 Successful Machine Learning Models: 6 Lessons Learned at Booking.com</a></h3>
+      <p>The strongest single piece of evidence for a sceptic. Across 23 comparisons, gains in offline model performance did not go with gains in business value, measured in randomised trials. The authors conclude: <q>Offline model performance metrics are only a health check, to make sure the algorithm does what we want to.</q> One section is headed <q>MODELING: BEFORE SOLVING A PROBLEM, DESIGN IT</q>. One company with plenty of traffic for experiments, and the authors say <q>we do not want to overstate the generality of this result</q>. Colyer's seven-minute summary is in the first section.</p>
+      <p class="meta"><span class="tag">Paper</span> about 30 to 40 min · KDD 2019 · abstract and video free on the conference page; its download button goes to the ACM library, which may ask for a university login</p>
+    </li>
+    <li>
+      <h3><a href="https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-1-55838468f429">Amatriain and Basilico, Netflix Recommendations: Beyond the 5 stars (Part 1)</a></h3>
+      <p>Netflix's own account of why the winning ensemble of its $1 million prize was not put into production: <q>the additional accuracy gains that we measured did not seem to justify the engineering effort needed to bring them into a production environment.</q> The prize metric, error on predicted star ratings, was <q>a proxy question that was easier to evaluate and quantify</q>. Tell the story fairly: two methods from the first year of the contest did go into production.</p>
+      <p class="meta"><span class="tag">Reading</span> about 10 min · Netflix Technology Blog, 2012 · free to read</p>
+    </li>
+    <li>
+      <h3><a href="https://www.rand.org/pubs/research_reports/RRA2680-1.html">Ryseff, De Bruhl and Newberry, The Root Causes of Failure for Artificial Intelligence Projects and How They Can Succeed</a></h3>
+      <p>RAND interviewed 65 experienced practitioners about why AI projects fail. The first root cause is not data or algorithms: <q>First, industry stakeholders often misunderstand—or miscommunicate—what problem needs to be solved using AI.</q> It is an interview study, so it gives causes as practitioners see them, not a failure rate. The rate quoted in its opening is not RAND's finding; see the box below.</p>
+      <p class="meta"><span class="tag">Paper</span> 5 min for the summary, 35 to 45 min for all of it · RAND, 2024 · free to read</p>
+    </li>
+    <li>
+      <h3><a href="https://pair.withgoogle.com/guidebook-v2/chapter/user-needs/">Google PAIR, People + AI Guidebook: User Needs + Defining Success</a></h3>
+      <p>Human-centred design turned into decisions you already make: whether AI is needed at all, what to automate and what to augment, and how to weigh false positives against false negatives. Two lines to keep: <q>Often a rule or heuristic-based solution will work just as well, if not better, than an AI version.</q> and <q>Make sure to test the balance between precision and recall with your users.</q> This is the second-edition chapter; the <a href="https://pair.withgoogle.com/guidebook/">current third edition</a> (2025) needs JavaScript. Guidance from a vendor's research group, based on its teams' experience rather than controlled evidence.</p>
+      <p class="meta"><span class="tag">Reading</span> about 20 min a chapter · Google PAIR, 2019, revised 2021 and 2025 · free to read</p>
+    </li>
+    <li>
+      <h3><a href="https://www.microsoft.com/en-us/research/uploads/prod/2019/01/Guidelines-for-Human-AI-Interaction-camera-ready.pdf">Amershi et al., Guidelines for Human-AI Interaction</a></h3>
+      <p>Eighteen guidelines, from making clear what the system can do to supporting efficient dismissal, tested by 49 design practitioners against 20 AI products. A ready checklist for any model with a user interface. Microsoft's <a href="https://www.microsoft.com/en-us/haxtoolkit/library/">HAX Toolkit design library</a> shows each one with examples (about 15 min to browse). Written before large language model products, and silent on whether a problem is worth solving.</p>
+      <p class="meta"><span class="tag">Paper</span> about 40 to 50 min · CHI 2019, Microsoft Research · free PDF</p>
+    </li>
+    <li>
+      <h3><a href="https://pubmed.ncbi.nlm.nih.gov/34152373/">Wong et al., External Validation of a Widely Implemented Proprietary Sepsis Prediction Model in Hospitalized Patients</a></h3>
+      <p>A deployed model judged by what it did in hospital. The Epic Sepsis Model <q>did not identify 1709 patients with sepsis (67%)</q> while alerting on 18% of all hospitalised patients, <q>thus creating a large burden of alert fatigue.</q> Its area under the curve was 0.63. People meet a model as a stream of alerts inside their work, and that is where it succeeds or fails. One health system, looked at retrospectively; an erratum was published.</p>
+      <p class="meta"><span class="tag">Paper</span> 3 min for the abstract · JAMA Internal Medicine, 2021 · abstract free on PubMed</p>
+    </li>
+    <li>
+      <h3><a href="https://www.ted.com/talks/tricia_wang_the_human_insights_missing_from_big_data">Tricia Wang, The human insights missing from big data</a></h3>
+      <p>An ethnographer on being told that her sample of 100 was too small, and her name for the habit behind it: <q>the quantification bias, which is the unconscious belief of valuing the measurable over the immeasurable.</q> The essay version, <a href="https://medium.com/ethnography-matters/why-big-data-needs-thick-data-b4b3e75e3d7">Why Big Data Needs Thick Data</a> (13 min), tells the Nokia story. Both are first-person accounts: treat them as stories, not studies, and do not repeat the unsourced statistic in the talk.</p>
+      <p class="meta"><span class="tag">Video</span> 16 min · TEDxCambridge, 2016 · free; transcript on the page</p>
+    </li>
+    <li>
+      <h3><a href="https://sloanreview.mit.edu/article/why-so-many-data-science-projects-fail-to-deliver/">Joshi, Su, Austin and Sundaram, Why So Many Data Science Projects Fail to Deliver</a></h3>
+      <p>Interviews with 57 executives, managers and data scientists at three large Indian banks, sorted into five named mistakes, from <q>The Hammer in Search of a Nail</q> to <q>The Rocky Last Mile</q>. The common thread: <q>The mistakes we identified invariably occurred at the interfaces between the data science function and the business at large.</q> In one case <q>the problem wasn’t the recommender’s model but the delivery mode of the recommendations</q>. A managerial article, not a peer-reviewed paper.</p>
+      <p class="meta"><span class="tag">Reading</span> about 12 to 15 min · MIT Sloan Management Review, 2021 · free articles are metered</p>
+    </li>
+    <li>
+      <h3><a href="https://www.kde.cs.uni-kassel.de/wp-content/uploads/lehre/ws2012-13/kdd/files/CRISPWP-0800.pdf">CRISP-DM 1.0: the business understanding phase</a></h3>
+      <p>Your own field's process model, written a quarter of a century ago, puts understanding what the client wants first, and says why: <q>A possible consequence of neglecting this step is to expend a great deal of effort producing the right answers to the wrong questions.</q> It speaks of a business and a client, not of end users. No official host was found; this is an unofficial copy on a university server.</p>
+      <p class="meta"><span class="tag">Reading</span> about 10 to 15 min for the relevant pages, of 78 · CRISP-DM 1.0, 1999 and 2000 · unofficial mirror</p>
+    </li>
+    <li>
+      <h3><a href="https://www.slideshare.net/slideshow/tw-d-slides-2/36802083">Max Shron, Thinking with Data (talk slides)</a></h3>
+      <p>A four-question scoping tool, CoNVO: context, need, vision, outcome. It starts where your work starts, <q>The world gives us vague requests.</q>, and makes the case for scoping before analysis: <q>We should have things clear before we start, or we end up with uninteresting questions.</q> Usable in a seminar the same day. The book of the same name is paid.</p>
+      <p class="meta"><span class="tag">Reading</span> about 10 min · Max Shron, 2014 · slides free to view</p>
+    </li>
+    <li>
+      <h3><a href="https://www.nngroup.com/articles/5-test-users-qual-quant/">Raluca Budiu, Why 5 Participants Are Okay in a Qualitative Study, but Not in a Quantitative One</a></h3>
+      <p>The answer to the first objection you will have. Five users is a model for detecting problems, not for estimating a rate. It assumes each person has about a 31% chance of meeting a given problem, and <q>the 5-user guideline only applies to qualitative, not to quantitative studies</q>. Note where the 31% comes from: <q>The 31% number was based on an average across several projects run in the early 90s.</q> Read it with <a href="https://www.nngroup.com/articles/quant-vs-qual/">Quantitative vs. Qualitative Usability Testing</a> (2017), on why a number can tell you that something is wrong but not what.</p>
+      <p class="meta"><span class="tag">Reading</span> about 20 min for both · Nielsen Norman Group, 2021 and 2017 · free to read; NN/g sells training</p>
+    </li>
+    <li>
+      <h3><a href="https://gking.harvard.edu/files/gking/files/0314policyforumff.pdf">Lazer, Kennedy, King and Vespignani, The Parable of Google Flu: Traps in Big Data Analysis</a></h3>
+      <p>Three pages on how Google Flu Trends went wrong: it <q>has missed high for 100 out of 108 weeks starting with August 2011</q>. The line to remember: <q>In short, the initial version of GFT was part flu detector, part winter detector.</q> The authors name the mistake: <q>“Big data hubris” is the often implicit assumption that big data are a substitute for, rather than a supplement to, traditional data collection and analysis.</q> Written by outside researchers; Google's own account is not part of it.</p>
+      <p class="meta"><span class="tag">Paper</span> about 10 to 15 min · Science, 2014 · free copy on an author's site</p>
+    </li>
+    <li>
+      <h3><a href="https://engineering.atspotify.com/2015/11/what-made-discover-weekly-one-of-our-most-successful-feature-launches-to-date">Spotify Engineering, What made Discover Weekly one of our most successful feature launches to date?</a></h3>
+      <p>A success in which the model was not the news: <q>Our underlying personalization technology is in a better shape than ever, but it was hidden several layers into the experience.</q> The format, a test with real listeners and a happy accident decided it: <q>a bug that occasionally let semi-familiar content through ended up staying in, since it turns out having one or two things you recognize seems to build trust in the playlist.</q> Celebratory, and it gives no figures for the effect.</p>
+      <p class="meta"><span class="tag">Reading</span> about 5 min · Sofie Lindblom with Matt Ogle, Spotify, 2015 · free to read</p>
+    </li>
+  </ul>
+
+  <div class="callout warn">
+    <p class="callout-title">Four numbers not to repeat</p>
+    <p>You will meet these on slides. None of them measures what the slogan claims.</p>
+    <ul>
+      <li><strong>“85% of AI projects fail”</strong> merges a 2018 Gartner forecast about projects giving <q><a href="https://www.itweb.co.za/article/four-ai-deployment-lessons-from-gartner/mQwkoM6K3XLq3r9A">erroneous outcomes due to bias</a></q>, known only through a news report, with a 2017 analyst's tweet about big data projects, <a href="https://www.techrepublic.com/article/85-of-big-data-projects-fail-but-your-developers-can-help-yours-succeed/">reported by TechRepublic</a>.</li>
+      <li><strong>“87% of data science projects never make it into production”</strong> is one unsourced sentence in <a href="https://venturebeat.com/ai/why-do-87-of-data-science-projects-never-make-it-into-production/">sponsored content on VentureBeat</a> (2019), which also equates 13% with <q>one out of every 10</q>.</li>
+      <li><strong>“More than 80% of AI projects fail”</strong> is introduced by RAND with <q><a href="https://www.rand.org/pubs/research_reports/RRA2680-1.html">By some estimates</a></q> and footnoted to a 2022 <a href="https://fortune.com/2022/07/26/a-i-success-business-sense-aible-sengupta/">Fortune profile of a software vendor's chief executive</a>, which names no surveys.</li>
+      <li><strong>“95% of generative AI pilots fail”</strong> comes from a 2025 MIT NANDA report built on 52 interviews and 153 survey responses; the 5% is the share of all organisations that put a task-specific tool into production. See the <a href="https://80000hours.org/podcast/episodes/ai-workplace-mit-study/">80,000 Hours critique</a>.</li>
+    </ul>
+  </div>
+
+  <h2 id="product">In product management</h2>
+  <p>Product teams treat design thinking as one way of doing <a href="reference/glossary.html#discovery">discovery</a> among several. Nearly every author here sells training or books: read them as experienced practitioners, not as research.</p>
+  <ul class="resource-list">
+    <li>
+      <h3><a href="https://www.svpg.com/four-big-risks/">Marty Cagan, The Four Big Risks</a></h3>
+      <p>The value, usability, feasibility and viability check from the first section.</p>
+      <p class="meta"><span class="tag">Reading</span> about 3 min · Silicon Valley Product Group, 2017 · free to read</p>
+    </li>
+    <li>
+      <h3><a href="https://www.svpg.com/the-origin-of-product-discovery/">Marty Cagan, The Origin of Product Discovery</a></h3>
+      <p>Where design thinking sits in a product team's work, in one sentence: <q>An MVP is a discovery technique, as is design thinking, as is customer development, as is “Jobs To Be Done.”</q> He says no more about it than that.</p>
+      <p class="meta"><span class="tag">Reading</span> about 3 min · Silicon Valley Product Group, 2020 · free to read</p>
+    </li>
+    <li>
+      <h3><a href="https://www.svpg.com/product-vs-feature-teams/">Marty Cagan, Product vs Feature Teams</a></h3>
+      <p>Why the same method works in one company and not in another. A feature team is handed features to build; an empowered product team is given a problem and measured by <a href="reference/glossary.html#outcome">outcomes</a> rather than <a href="reference/glossary.html#output">output</a>. His warning: <q>These feature teams will often think they are doing product discovery, but really it’s just design and maybe a little usability testing.</q> His claim that few teams are empowered is an impression, not a measurement.</p>
+      <p class="meta"><span class="tag">Reading</span> about 10 min · Silicon Valley Product Group, 2019 · free to read</p>
+    </li>
+    <li>
+      <h3><a href="https://jpattonassociates.com/dual-track-development/">Jeff Patton, Dual Track Development is not Duel Track</a></h3>
+      <p>Discovery and delivery are two kinds of work done by one team, not a hand-off between two: <q>Two tracks, not two teams</q>. That matters for data scientists, who are often put in a separate team upstream. Cagan's 2012 post <a href="https://www.svpg.com/dual-track-agile/">Dual-Track Agile</a> described the idea; he has since dropped the name: <q>I stopped using the term “Dual-track Agile” because the phrase made people focus far too much on process, and not enough on the principles.</q></p>
+      <p class="meta"><span class="tag">Reading</span> about 9 min · Jeff Patton, 2017 · free to read; Patton sells training</p>
+    </li>
+    <li>
+      <h3><a href="https://www.producttalk.org/outcomes-vs-outputs/">Teresa Torres, Outcomes vs. Outputs</a></h3>
+      <p>The distinction behind every success metric you will be asked to choose. She quotes Josh Seiden's definition: <q>An outcome is a change in human behavior that drives business results.</q> A model's accuracy is an output; whether people act differently is the outcome.</p>
+      <p class="meta"><span class="tag">Reading</span> about 11 min · Product Talk, 2026 · free to read; Product Talk sells courses</p>
+    </li>
+    <li>
+      <h3><a href="https://www.producttalk.org/assumption-testing/">Teresa Torres, Assumption Testing: Everything You Need to Know to Get Started</a></h3>
+      <p>How to test the beliefs under an idea before you build it, with a distinction you will recognise: <q>Assumption tests are used in discovery when trying to decide between ideas. Experiments are used to measure the impact of what we built.</q> It counts mining data you already hold as one kind of test. The treatment of evidence is informal, with no sample sizes or error rates, which is worth criticising.</p>
+      <p class="meta"><span class="tag">Reading</span> 18 min · Product Talk, 2023 · free to read; several sections point to a paid course</p>
+    </li>
+    <li>
+      <h3><a href="https://www.producttalk.org/opportunity-solution-trees/">Teresa Torres, Opportunity Solution Trees</a></h3>
+      <p>Discovery drawn as a tree, which suits people who think in trees: an outcome at the root, then customer needs and pain points found in interviews, then solutions, then assumption tests. <q>The root of the tree is your desired outcome—the business need that reflects how your team can create business value.</q> The <a href="https://www.producttalk.org/opportunity-solution-tree-origin/">origin post</a> traces it to a d.school exercise. Her short <a href="https://www.producttalk.org/product-trio/">product trio</a> explainer (3 min) says who does the work: a product manager, a designer and an engineer, together from start to finish. No evidence is offered beyond the author's coaching experience.</p>
+      <p class="meta"><span class="tag">Reading</span> about 30 min · Product Talk, 2023, updated 2026 · free to read; links to paid courses</p>
+    </li>
+    <li>
+      <h3><a href="https://www.gv.com/sprint/">GV, The Design Sprint</a></h3>
+      <p>The whole process in five days: map the problem on Monday, sketch on Tuesday, decide on Wednesday, build a realistic prototype on Thursday, test with customers on Friday. The free guide has a checklist and a video for each day, and a video on interviewing. Its pitch: <q>The sprint gives teams a shortcut to learning without building and launching.</q> It is promotional, and its success stories are chosen by the publisher.</p>
+      <p class="meta"><span class="tag">Tool</span> about 5 min to read, plus videos · GV, 2019 · free; the book is sold separately</p>
+    </li>
+  </ul>
+
+  <p>A product manager will ask you for artefacts by name. These are the best free guides to each, and who publishes them.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>The best free guide to each artefact</caption>
+      <thead><tr><th scope="col">Artefact</th><th scope="col">Best free guide</th><th scope="col">Time</th><th scope="col">Publisher, and what it sells</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Problem statement</th><td><a href="https://www.nngroup.com/articles/problem-statements/">Problem Statements in UX Discovery</a> (Rosala, 2021). For a class exercise: Atlassian's <a href="https://www.atlassian.com/team-playbook/plays/problem-framing">Problem Framing</a> play</td><td>5 min; the play runs 30 min</td><td>Nielsen Norman Group, which sells UX courses; Atlassian, which sells Confluence and Trello</td></tr>
+        <tr><th scope="row">Persona</th><td><a href="https://www.nngroup.com/articles/persona/">Personas Make Users Memorable</a> (Dykes, 2025). The data science angle: <a href="https://www.nngroup.com/articles/persona-types/">3 Persona Types: Lightweight, Qualitative, and Statistical</a> (Laubheimer, 2020)</td><td>3 min; 8 min</td><td>Nielsen Norman Group</td></tr>
+        <tr><th scope="row">Journey map</th><td><a href="https://www.nngroup.com/articles/journey-mapping-101/">Journey Mapping 101</a> (Wang and Gibbons, 2026)</td><td>about 10 to 11 min</td><td>Nielsen Norman Group</td></tr>
+        <tr><th scope="row">Empathy map</th><td><a href="https://www.nngroup.com/articles/empathy-mapping/">Empathy Mapping: The First Step in Design Thinking</a> (Krause and Gibbons, 2026); more under <a href="#methods">Methods</a></td><td>about 10 min</td><td>Nielsen Norman Group</td></tr>
+        <tr><th scope="row">How might we question</th><td><a href="https://www.nngroup.com/articles/how-might-we-questions/">Using “How Might We” Questions to Ideate on the Right Problems</a> (Rosala, 2021)</td><td>4 min</td><td>Nielsen Norman Group</td></tr>
+        <tr><th scope="row">Assumption test</th><td>Torres, Assumption Testing (above). For the hypothesis wording: <a href="https://jeffgothelf.com/blog/the-hypothesis-prioritization-canvas/">The Hypothesis Prioritization Canvas</a> (Gothelf, 2019)</td><td>18 min; about 5 min</td><td>Product Talk and Jeff Gothelf, who both sell training</td></tr>
+        <tr><th scope="row">Opportunity assessment</th><td><a href="https://www.svpg.com/assessing-product-opportunities/">Assessing Product Opportunities</a> (Cagan, 2006), ten questions. Or Patton's one-page <a href="https://jpattonassociates.com/opportunity-canvas/">Opportunity Canvas</a> (2016)</td><td>about 5 min; about 10 min</td><td>Silicon Valley Product Group and Jeff Patton, who sell workshops and classes</td></tr>
+        <tr><th scope="row">Product requirements document</th><td><a href="https://www.atlassian.com/agile/product-management/requirements">How to create a product requirements document (PRD)</a></td><td>about 10 min</td><td>Atlassian; the template needs Confluence</td></tr>
+        <tr><th scope="row">One-page brief</th><td>Lenny Rachitsky's 1-pager template, from <a href="https://www.lennysnewsletter.com/p/my-favorite-templates-issue-37">My favorite product management templates</a></td><td>about 2 min to scan</td><td>Lenny's Newsletter, a paid newsletter; this issue is free</td></tr>
+        <tr><th scope="row">Press release first</th><td><a href="https://www.allthingsdistributed.com/2006/11/working_backwards.html">Working Backwards</a> (Werner Vogels, 2006), Amazon's habit of writing the launch press release before the product</td><td>about 3 min</td><td>All Things Distributed, Vogels's own blog</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="methods">Methods and templates by mode</h2>
+  <p>What to do in each mode, with the licence where the source states one. Link to these rather than copying them: most allow sharing with credit, and some allow no changes.</p>
+  <ul class="resource-list">
+    <li>
+      <h3><a href="https://dschool.stanford.edu/tools/the-gift-giving-project">The Gift-Giving Project and the Wallet Project</a></h3>
+      <p>The fastest way to do a whole cycle before you read any theory. In pairs, in 60 minutes, you interview, dig deeper, take a stand with a <a href="reference/glossary.html#point-of-view">point of view</a>, sketch, get feedback, build, and get feedback again, with timings printed in the facilitator's guide. The Wallet version opens with a deliberate false start: three minutes to draw the ideal wallet before you have talked to anyone, to set a problem-centred approach against a human-centred one. The interviews last four minutes and the user is a classmate, so this is a taste of field research, not the real thing.</p>
+      <p class="meta"><span class="tag">Tool</span> 60 min in class; about 15 min to read a guide · Stanford d.school · CC BY-NC-SA 4.0</p>
+    </li>
+    <li>
+      <h3><a href="https://dschool.stanford.edu/tools/design-thinking-bootleg">Design Thinking Bootleg: the cards for each mode</a></h3>
+      <p>The cards you will use most, by number. Interviewing: cards 3 (Interview Preparation) and 4 (Interview for Empathy). Point of view: card 11. <a href="reference/glossary.html#how-might-we">How might we</a>: card 13. Brainstorming: cards 15 and 35 (Yes, And! Brainstorm). Prototyping: card 26, Wizard of Oz Prototyping; the <a href="reference/glossary.html#wizard-of-oz">glossary</a> says what that means for a data product. Testing: cards 22 (Testing with Users), 27 (the Feedback Capture Matrix, which this course calls the <a href="reference/glossary.html#feedback-grid">feedback grid</a>) and 29 (I Like, I Wish, What If). In the PDF, card n starts on page 2n + 11.</p>
+      <p class="meta"><span class="tag">Tool</span> about 2 min a card · Stanford d.school, 2018 · CC BY-NC-SA 4.0</p>
+    </li>
+    <li>
+      <h3><a href="https://www.nngroup.com/articles/user-interviews/">User Interviews 101</a></h3>
+      <p>How to plan and run an interview, and what it cannot tell you. Its table separates interviews, which capture what people say, from usability tests, which capture what they do: close to the difference between stated and revealed preference. Read the section on limitations before you trust a quotation.</p>
+      <p class="meta"><span class="tag">Reading</span> about 9 min · Maria Rosala and Kara Pernice, Nielsen Norman Group, 2023 · free to read; NN/g sells courses</p>
+    </li>
+    <li>
+      <h3><a href="https://www.cambridge.org/core/journals/design-science/article/use-of-recommended-interviewing-practices-by-novice-engineering-designers-to-elicit-information-during-requirements-development/F381F9A0E2ED7E4349B338A1990A12B0">Mohedas et al., The use of recommended interviewing practices by novice engineering designers</a></h3>
+      <p>The nearest study to you: engineering students interviewing stakeholders. Its review of earlier studies names two common faults of novice teams: <q>asking closed-ended questions that implicitly constrained interviewees’ responses and utilising overly technical language that was misaligned with interviewees’ domain knowledge</q>. The stronger interviewers encouraged deep thinking, stayed flexible enough to follow unexpected leads, co-created with the interviewee and brought in domain knowledge. Eight participants at one university in a laboratory task, and a correlation, not a cause.</p>
+      <p class="meta"><span class="tag">Paper</span> about 45 min · Design Science, 2022 · open access, CC BY 4.0</p>
+    </li>
+    <li>
+      <h3><a href="https://www.nngroup.com/articles/empathy-mapping/">Empathy Mapping: The First Step in Design Thinking</a></h3>
+      <p>An <a href="reference/glossary.html#empathy-map">empathy map</a> sorts what you know about a user into Says, Thinks, Does and Feels. The common failure is filling it from memory: <q>A team that fills a map from memory produces a record of its own beliefs, then treats that record as evidence for the rest of the project.</q> The test for every note: <q>Can I trace this sticky note back to actual research evidence?</q> It draws the line on AI too: organising evidence you have is fine, generating evidence you lack is not. For the originator's version, see Dave Gray's <a href="https://gamestorming.com/empathy-mapping/">Empathy Map Canvas</a>, which separates what you saw from what you inferred.</p>
+      <p class="meta"><span class="tag">Reading</span> about 10 min · Rachel Krause and Sarah Gibbons, Nielsen Norman Group, 2026 · free to read; Gray's canvas carries a copyright notice only</p>
+    </li>
+    <li>
+      <h3><a href="https://www.ideou.com/blogs/inspiration/7-simple-rules-of-brainstorming">IDEO U, 7 Simple Rules of Brainstorming</a></h3>
+      <p>The Bootleg has no list of brainstorming rules; this page does. Defer judgment, encourage wild ideas, build on the ideas of others, stay focused on the topic, one conversation at a time, be visual, go for quantity. The last rule comes with a number you can hold a team to: <q>For any 60-minute session, you should try to generate 100 ideas.</q></p>
+      <p class="meta"><span class="tag">Reading</span> about 3 min · IDEO U, updated 2025 · free to read; no open licence; promotes paid courses</p>
+    </li>
+    <li>
+      <h3><a href="https://www.strategyzer.com/library/how-assumptions-mapping-can-focus-your-teams-on-running-experiments-that-matter">David J. Bland, How assumptions mapping can focus your teams on running experiments that matter</a></h3>
+      <p>The bridge from design thinking to product work. Write each belief as a hypothesis, one per sticky note, sorted into desirability, feasibility, viability and adaptability. Place each on a two-by-two of importance against evidence, and test first what is important and has no evidence: your <a href="reference/glossary.html#riskiest-assumption">riskiest assumption</a>. Start with <q>What are all the things that need to be true for this idea to work?</q> The evidence axis is where a data scientist earns a place: what data would move this note? Practitioner guidance; no controlled evaluation of it was found.</p>
+      <p class="meta"><span class="tag">Reading</span> 3 min · Strategyzer, 2020 · free to read; no open licence; Strategyzer sells training</p>
+    </li>
+    <li>
+      <h3><a href="https://www.tomwujec.com/marshmallow-challenge">Tom Wujec, The Marshmallow Challenge</a></h3>
+      <p>Teams have 18 minutes to build the tallest free-standing structure they can from 20 sticks of spaghetti, a yard of tape, a yard of string and one marshmallow, which must end up on top. It makes the cost of testing late visible in a way no slide can. Show Wujec's <a href="https://www.ted.com/talks/tom_wujec_build_a_tower_build_a_team">six-minute TED talk</a> after the build, never before. His claim that kindergarten graduates beat business-school graduates is a workshop observation, not a study. The d.school's <a href="https://dschool.stanford.edu/tools/spaghetti-marshmallow-challenge">30-minute version</a> gives half the time to the debrief and carries an open licence.</p>
+      <p class="meta"><span class="tag">Tool</span> 45 to 60 min in class, about 8 min to read · Tom Wujec · copyright notice only; the d.school version is CC BY-NC-SA 4.0</p>
+    </li>
+    <li>
+      <h3><a href="https://dschool.stanford.edu/tools/i-love-algorithms-machineless-machine-learning">I Love Algorithms: A Machineless Machine Learning Creation Kit</a></h3>
+      <p>Cards that explain six kinds of algorithm (classification, clustering, reinforcement learning, dimensionality reduction, regression and association) as a cartoon, a short description and the questions each might answer. It was made so that anyone, technical or not, can prototype with machine learning. You can run it the other way round: start from a user's <a href="reference/glossary.html#need">need</a> and ask which capability, if any, serves it.</p>
+      <p class="meta"><span class="tag">Tool</span> 45 to 60 min in class · Stanford d.school · CC BY 4.0</p>
+    </li>
+  </ul>
+
+  <h2 id="ai">AI in the design process</h2>
+  <p>The short version of the evidence. AI ideas rate well one at a time, but as a set they are more alike. A <a href="reference/glossary.html#synthetic-user">simulated user</a> is for drafting hypotheses and rehearsing questions, never for findings. And AI help is task-specific: it can make you worse on the wrong task.</p>
+  <ul class="resource-list">
+    <li>
+      <h3><a href="https://www.nngroup.com/articles/synthetic-users/">Synthetic Users: If, When, and How to Use AI-Generated “Research”</a></h3>
+      <p>The authors compared AI-generated respondents with three of their own interview studies. The synthetic users were shallow, too agreeable and no help with priorities: <q>Real people care about some things more than others. Synthetic users seem to care about everything.</q> Legitimate uses: desk research, drafting hypotheses, piloting an interview guide. A 2026 follow-up, <a href="https://www.nngroup.com/articles/synthetic-users-vs-human-respondents/">Synthetic Users vs. Human Respondents</a> (about 12 min), put one survey question to 120 synthetic respondents and compared them with 604 people: same conclusion, far less variation. <q>Our synthetic respondents collapsed onto a dozen labels; the humans spread across more than 50.</q> Practitioner comparisons, not experiments.</p>
+      <p class="meta"><span class="tag">Reading</span> about 15 min · Maria Rosala and Kate Moran, Nielsen Norman Group, 2024 · free to read</p>
+    </li>
+    <li>
+      <h3><a href="https://mackinstitute.wharton.upenn.edu/wp-content/uploads/2023/08/LLM-Ideas-Working-Paper.pdf">Girotra, Meincke, Terwiesch and Ulrich, Ideas Are Dimes A Dozen</a></h3>
+      <p>The strongest case for AI in ideation. Online raters were more willing to buy products proposed by GPT-4 than by students, and 35 of the 40 best ideas came from the model, though the students' ideas were rated more novel. The authors name what they did not measure: <q>Our analysis does not speak to the similarity or variability in the content of ideas.</q> Quality here is stated purchase intent, in one product category, with the model of 2023.</p>
+      <p class="meta"><span class="tag">Paper</span> about 35 min · Mack Institute working paper, 2023 · free PDF; not peer reviewed in this form</p>
+    </li>
+    <li>
+      <h3><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532/">Doshi and Hauser, Generative AI enhances individual creativity but reduces the collective diversity of novel content</a></h3>
+      <p>A preregistered experiment with 293 writers. Stories written with AI ideas were rated more creative, and they were more alike: <q>generative AI–enabled stories are more similar to each other than stories by humans alone.</q> A 2025 re-analysis of five brainstorming experiments found the same drop in diversity; its <a href="https://mackinstitute.wharton.upenn.edu/2025/new-in-nature-chatgpt-decreases-idea-diversity-in-brainstorming/">three-minute summary</a> reports that nine participants who used ChatGPT independently chose the same name for a toy. Prompting can narrow the gap but not close it, according to a <a href="https://arxiv.org/abs/2402.01727">2024 preprint</a> by Meincke, Mollick and Terwiesch. The rule that follows: generate ideas alone first, then use AI to widen the pool, then check how alike the ideas are.</p>
+      <p class="meta"><span class="tag">Paper</span> about 30 min · Science Advances, 2024 · open access, CC BY 4.0</p>
+    </li>
+    <li>
+      <h3><a href="https://www.hbs.edu/faculty/Pages/item.aspx?num=64700">Dell'Acqua et al., Navigating the Jagged Technological Frontier</a></h3>
+      <p>758 consultants at Boston Consulting Group, randomly assigned to work with or without GPT-4. On tasks inside the model's capability they did more, faster and better. On one task chosen to fall outside it, <q>subjects using AI were 19% less likely to produce correct solutions compared with those without AI</q>. The frontier is jagged: tasks that look equally hard fall on either side, so part of your job is telling which side you are on. One firm, short tasks, the GPT-4 of 2023, and a single task outside the frontier, as the authors say themselves.</p>
+      <p class="meta"><span class="tag">Paper</span> about 60 min · Organization Science, 2026, first a working paper in 2023 · open access, CC BY 4.0</p>
+    </li>
+    <li>
+      <h3><a href="https://edges.ideo.com/posts/a-human-centered-framework-for-using-ai-in-design-research">IDEO, A human-centered framework for using AI in design research</a></h3>
+      <p>Four jobs for a model in research, none of which is replacing the user: widen the team's view, notice nuance in research you already have, challenge your assumptions, and turn findings into something people can explore. The third suits an agentic coding tool well. The warning: <q>So sure, AI can make research faster. But remove all the friction, and we might just remove the engine of real learning.</q> A view from practice, with no evaluation data.</p>
+      <p class="meta"><span class="tag">Reading</span> about 10 min · Hannah Rosenfeld and Jenna Fizel, IDEO, 2026 · free to read; no open licence</p>
+    </li>
+    <li>
+      <h3><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/">Bastani et al., Generative AI without guardrails can harm learning</a></h3>
+      <p>A randomised trial with nearly 1,000 high-school students in mathematics. With a plain ChatGPT-style assistant, practice scores were 48% higher than the control group's, and scores on the exam taken without it were 17% lower. A tutor that gave hints but not answers largely removed the harm, though it did not beat the control group either. The students did not notice the harm. One school, one subject, four sessions. This is why the course's <a href="tutor.html">AI tutor</a> will not write your answers.</p>
+      <p class="meta"><span class="tag">Paper</span> about 35 min · PNAS, 2025 · open access, CC BY-NC-ND 4.0</p>
+    </li>
+    <li>
+      <h3><a href="https://www.nature.com/articles/s41598-025-97652-6">Kestin et al., AI tutoring outperforms in-class active learning</a></h3>
+      <p>A randomised crossover trial in a Harvard physics course (N = 194): students learned more, in less time, from a tutor built around the instructors' own step-by-step solutions than from a good active-learning class. The structure did the work, not the model alone: <q>we found that a system prompt could not reliably provide enough structure to scaffold problems with multiple parts</q>. The supplementary file prints the prompt, including <q>Only give away ONE STEP AT A TIME, DO NOT give away the full solution in a single message</q>. One course, two lessons, and the authors warn against generalising.</p>
+      <p class="meta"><span class="tag">Paper</span> about 35 min, plus 5 min for the prompt · Scientific Reports, 2025 · open access, CC BY-NC-ND 4.0</p>
+    </li>
+    <li>
+      <h3><a href="https://www.moreusefulthings.com/student-exercises">Ethan Mollick and Lilach Mollick, prompt library: student exercises</a></h3>
+      <p>The most reusable tutor prompt found, and the only one with an open licence. Its list of things not to do is the core of a tutor that makes you think: no immediate answers, no answer when asked, and no asking whether you understand, because <q>they may not know if they understand</q>. The page also has prompts in which you teach the AI, or practise a negotiation. Both this page and the main <a href="https://www.moreusefulthings.com/prompts">prompt library</a> carry a sentence addressed to AI systems: a live example of why an agent should treat what it reads as data, not instructions.</p>
+      <p class="meta"><span class="tag">Tool</span> about 5 min for the tutoring prompt · More Useful Things, 2024 · the prompts are CC BY 4.0; nothing else on the site is</p>
+    </li>
+    <li>
+      <h3><a href="https://code.claude.com/docs/en/output-styles">Claude Code documentation: Output styles</a></h3>
+      <p>How to make an agentic coding tool hold work back for you. In the built-in Learning style the assistant does the routine work, stops at a real design decision, leaves a few lines for you to write and waits. A project can carry its own style in a Markdown file. The documentation is candid about the limit: <q>An output style gives Claude instructions to follow. It doesn't guarantee that something always happens or never happens.</q> The product changes quickly, so check the page again before you rely on it.</p>
+      <p class="meta"><span class="tag">Reading</span> about 10 min · Anthropic, read December 2026 · free to read; no open licence</p>
+    </li>
+  </ul>
+
+  <h2 id="jtbd">Jobs to Be Done</h2>
+  <p>A second lens on needs, taught in <a href="lessons/0006-jobs-to-be-done.html">lesson 6</a>: what is the product hired to do, and what is it hired instead of? Two schools use the name and disagree about what a <a href="reference/glossary.html#job-to-be-done">job</a> is. The list gives both.</p>
+  <ul class="resource-list">
+    <li>
+      <h3><a href="https://www.library.hbs.edu/working-knowledge/clay-christensens-milkshake-marketing">Carmen Nobel, Clay Christensen's Milkshake Marketing</a></h3>
+      <p>The canonical story in Harvard's own words. A researcher watching a fast-food chain's customers found that <q>40 percent of the milkshakes were purchased first thing in the morning.</q> Christensen: <q>We realized that the causal mechanism behind a purchase is, 'Oh, I've got a job to be done.'</q> Read it as a parable, because the details change between tellings. On <a href="https://hbr.org/podcast/2016/12/the-jobs-to-be-done-theory-of-innovation">HBR's IdeaCast</a> (free transcript) Christensen says sales rose sevenfold; Bob Moesta, whose team says it did the interviews, says in <a href="https://therewiredgroup.com/circuit-breaker-podcast/the-rest-of-the-milkshake-story/">The Rest of the Milkshake Story</a> that the franchisees turned the product down.</p>
+      <p class="meta"><span class="tag">Reading</span> about 8 min · HBS Working Knowledge, 2011 · free to read; carries a correction note</p>
+    </li>
+    <li>
+      <h3><a href="https://www.christenseninstitute.org/theory/jobs-to-be-done/">Christensen Institute, Jobs to Be Done Theory</a></h3>
+      <p>The current definition from the institute that carries Christensen's name: <q>People don't simply buy or pick products or services; they pull them into their lives to make progress.</q> Short cases follow. For the method in depth, read Christensen and colleagues' 2007 article <a href="https://sloanreview.mit.edu/article/finding-the-right-job-for-your-product/">Finding the Right Job For Your Product</a> (free to read, about 20 to 25 min), whose footnote admits the milkshake case is disguised.</p>
+      <p class="meta"><span class="tag">Reading</span> about 5 min · Clayton Christensen Institute · free to read</p>
+    </li>
+    <li>
+      <h3><a href="https://www.intercom.com/blog/using-job-stories-design-features-ui-ux/">Alan Klement, Designing features using Job Stories</a></h3>
+      <p>The job story, written against personas and user stories: <q>Personas and User Stories made sense when customers and product teams were far from each other.</q> Pair it with Paul Adams, <a href="https://www.intercom.com/blog/accidentally-invented-job-stories/">How we accidentally invented Job Stories</a> (7 min), which gives the template as text: when a situation arises, I want to do something, so I can reach an outcome. Both are content marketing for a software company.</p>
+      <p class="meta"><span class="tag">Reading</span> 7 min each · Intercom blog, 2013 and 2016 · free to read</p>
+    </li>
+    <li>
+      <h3><a href="https://alistapart.com/article/jobs-to-be-done/">Jim Kalbach, Jobs To Be Done</a></h3>
+      <p>The only free piece found that sets job statements beside design thinking's need statements: design thinking centres on a persona, Jobs to Be Done on the circumstances. Kalbach is even-handed about his own method. In <a href="https://www.productschool.com/blog/product-management-2/jobs-to-be-done-product-management/">an interview with Product School</a> (2023) he says of it: <q>It’s not the only perspective and it’s not going to reinvent the world for you, but it’s another data point.</q></p>
+      <p class="meta"><span class="tag">Reading</span> about 10 to 12 min · A List Apart, 2020 · free to read</p>
+    </li>
+    <li>
+      <h3><a href="https://www.nngroup.com/articles/personas-jobs-be-done/">Page Laubheimer, Personas vs. Jobs-to-Be-Done</a></h3>
+      <p>The reply to the claim that jobs make personas obsolete: <q>Despite many contrary voices suggesting that JTBD can entirely replace personas, the two are in fact, quite compatible.</q> There is a three-minute <a href="https://www.nngroup.com/videos/jobs-be-done-vs-personas/">video version</a>.</p>
+      <p class="meta"><span class="tag">Reading</span> about 8 min · Nielsen Norman Group, 2017 · free to read; NN/g sells training</p>
+    </li>
+    <li>
+      <h3><a href="https://strategyn.com/jobs-to-be-done/">Tony Ulwick, Jobs-to-be-Done (Strategyn)</a></h3>
+      <p>Vendor material, from the other school. Outcome-Driven Innovation treats a job as a process to be carried out and turns interviews into 50 to 150 measurable outcome statements, then a survey and a scoring formula. On where design thinking fits: <q>Use JTBD/ODI to identify where to focus, then Design Thinking to explore solutions.</q> Ulwick's book, <a href="https://jobs-to-be-done-book.com/">Jobs to Be Done: Theory to Practice</a>, is a free PDF after a form. Do not repeat the site's success rate: it rests on 21 product launches rated by the companies that sponsored them.</p>
+      <p class="meta"><span class="tag">Reading</span> 15 to 30 min · Strategyn · vendor material; free to read</p>
+    </li>
+  </ul>
+
+  <h2 id="evidence">Evidence and criticism</h2>
+  <p>The claims you will be shown, what their sources describe, and the critics worth reading in full. <a href="lessons/0005-design-thinking-in-product-management.html#evidence">Lesson 5</a> has the short version.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>Claims and studies, and what their sources describe</caption>
+      <thead><tr><th scope="col">The claim or study</th><th scope="col">What the source describes</th><th scope="col">Who produced it</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">“Design thinking returns 301% on investment”</th><td>A three-year financial model of a hypothetical composite company, <q>$48.4 million in benefits versus costs of $12 million</q>, built from <q>interviews with four IBM clients and 60 executive survey respondents</q>. Of the 60, 52% named IBM when asked whom they associate with design thinking.</td><td><a href="https://www.ibm.com/downloads/cas/Z4WBDR8Q">Forrester Consulting, February 2018</a>, commissioned by IBM, which sells the service</td></tr>
+        <tr><th scope="row">“Design-led companies beat the S&amp;P 500 by 211%”</th><td>Ten-year share-price returns of 16 companies chosen by experts as <q>design-centric</q>, with membership revised each year and no control for sector or size. The authors call the index <q>a theoretical construction</q>.</td><td><a href="https://www.dmi.org/page/2015DVIandOTW">Design Management Institute with Motiv Strategies, 2015 results</a>: a trade body and a consultancy</td></tr>
+        <tr><th scope="row">“Good design brings 32% more revenue and 56% more shareholder return”</th><td>A study of 300 listed companies over five years, known here only through press reports, which word the 32 differently (<a href="https://www.dezeen.com/2018/10/25/good-design-good-for-business-mckinsey-company-report/">Dezeen</a> and <a href="https://metropolismag.com/viewpoints/mckinsey-value-design-study-2018/">Metropolis</a>). A co-author: <q><a href="https://metropolismag.com/viewpoints/mckinsey-value-design-study-2018/">This is a social science, so every study is one of correlation</a></q>.</td><td>McKinsey, October 2018, which sells design consulting; the report itself would not load</td></tr>
+        <tr><th scope="row">An experiment with 53 teams</th><td>Teams using design thinking produced better product concepts than a control group using a traditional method, <q>in terms of the feasibility, relevance and specificity of concepts, but not the novelty</q>.</td><td><a href="https://doi.org/10.1016/j.emj.2020.02.002">Meinel et al., European Management Journal, 2020</a>; peer reviewed; abstract free</td></tr>
+        <tr><th scope="row">A study of 247 product development projects</th><td>Design thinking by the team went with more useful products, and with more novel ones <q>only in familiar contexts</q>.</td><td><a href="https://doi.org/10.1111/jpim.12528">Nagaraj et al., Journal of Product Innovation Management, 2020</a>; peer reviewed; abstract free</td></tr>
+        <tr><th scope="row">A review of 24 health-care studies</th><td><q>Twelve were successful, 11 reported mixed success, and one was not successful.</q> Most studies were of poor or fair quality, and the authors warn that <q>there was likely publication bias, which may have led to overestimation of the effectiveness of Design Thinking</q>.</td><td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6178900/">Altman, Huang and Breland, Preventing Chronic Disease, 2018</a>; free</td></tr>
+        <tr><th scope="row">160 students in 62 projects for companies</th><td>The effect of design thinking practices on project performance was <q>fully mediated by psychological empowerment</q>, which suggests the benefit comes through motivation as much as through the tools. Student teams, so generalise with care.</td><td><a href="https://doi.org/10.1111/caim.12408">Roth et al., Creativity and Innovation Management, 2020</a>; open access</td></tr>
+        <tr><th scope="row">A survey of innovation managers</th><td>Concludes that design thinking <q>strengthens new product and service performance, and has robust effects across levels of market turbulence</q>. The sample size is not given in the abstract.</td><td><a href="https://doi.org/10.1016/j.jbusres.2020.06.038">Nakata and Hwang, Journal of Business Research, 2020</a>; abstract free</td></tr>
+        <tr><th scope="row">An exploratory study of 22 organisations</th><td>Interviews about successful projects chosen for study, with no comparison group and outcomes reported by participants. It begins from the gap: <q>little rigorous research on its efficacy in practice has been conducted, though anecdotal reports of success are numerous</q>.</td><td><a href="https://designatdarden.org/app/uploads/2018/01/Working-paper-Liedtka-Evaluating-the-Impact-of-Design-Thinking.pdf">Jeanne Liedtka, Darden working paper, 2018</a>, by an author who writes and teaches on design thinking; its cover asks readers not to pass the file on, so link to it</td></tr>
+        <tr><th scope="row">What the term means</th><td>A review of the literature with a card sort by designers finds the concept is <q>a construct plagued by polysemy and thus threatened by “construct collapse.”</q> A review of the idea, not a test of whether it works.</td><td><a href="https://doi.org/10.1111/jpim.12466">Micheli et al., Journal of Product Innovation Management, 2019</a>; abstract free</td></tr>
+        <tr><th scope="row">A meta-analysis of 25 studies</th><td>Design thinking as a way of teaching: overall effect r = 0.436, with very high heterogeneity (I² = 92.6%), and 21 of the 25 studies from Asia. It measures learning in classrooms, not products or business results.</td><td><a href="https://www.nature.com/articles/s41599-024-03237-5">Yu, Yu and Lin, Humanities and Social Sciences Communications, 2024</a>; open access, CC BY 4.0</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>No meta-analysis of design thinking's effect on product or business results was found. That means not found, not shown not to exist. The modest claim is the defensible one, and IDEO, the firm whose definition this course uses, makes it itself: <q><a href="https://designthinking.ideo.com/faq/how-do-people-define-design-thinking">It’s not a fail-safe approach; nor is it the only approach.</a></q></p>
+
+  <p>The serious critics, quoted fairly. Most attack the packaging and the over-claiming more than the practices, and their own evidence is mostly cases and testimony too.</p>
+  <ul class="resource-list">
+    <li>
+      <h3><a href="https://www.itsnicethat.com/articles/natasha-jen-pentagram-graphicdesign-230218">Natasha Jen, Why Design Thinking is bullshit</a></h3>
+      <p>The written version of the talk in the first section, by a designer defending craft: <q>It's a rudimentary problem-solving framework masquerading as a scientific method.</q> Her target is the selling more than the ideas, and months after the talk she said so on the <a href="https://designobserver.com/s3e9-natasha-jen/">Design Observer podcast</a>: <q>Design thinking is not bullshit. However, the marketing of design thinking is completely bullshit.</q></p>
+      <p class="meta"><span class="tag">Reading</span> 2 to 3 min · It's Nice That, 2018 · free to read; strong language</p>
+    </li>
+    <li>
+      <h3><a href="https://www.chronicle.com/article/design-thinking-is-a-boondoggle/">Lee Vinsel, Design Thinking Is a Boondoggle</a></h3>
+      <p>The sharpest version of the charge that design thinking is old ideas in new jargon, sold at a premium: <q>Design thinking, in other words, is just a fancy way of talking about consulting.</q> Vinsel studies science, technology and society and is an outsider to design practice; his evidence on how the method is used is an informal survey. The longer <a href="https://sts-news.medium.com/design-thinking-is-kind-of-like-syphilis-its-contagious-and-rots-your-brains-842ed078af29">Medium original</a> (36 min) is cruder, starting with its title: <q>It is commonsense tarted up in mumbo jumbo.</q> Good practice in separating an argument from its tone.</p>
+      <p class="meta"><span class="tag">Reading</span> about 18 min · The Chronicle of Higher Education, 2018 · free with sign-up</p>
+    </li>
+    <li>
+      <h3><a href="https://www.core77.com/posts/16790/Design-Thinking-A-Useful-Myth">Don Norman, Design Thinking: A Useful Myth</a></h3>
+      <p>A critic who changed his mind on the record. In 2010: <q>Design thinking is a public relations term for good, old-fashioned creative thinking.</q> In 2013, in <a href="https://www.core77.com/posts/24579/Rethinking-Design-Thinking">Rethinking Design Thinking</a>: <q>OK, I take it back. Well, some of it anyway.</q> What changed was his conclusion, not his premise. He kept meeting people who jump to solutions without questioning assumptions, and designers at least try to teach that habit systematically: <q>As a result, I have changed my mind: Design Thinking really is special.</q></p>
+      <p class="meta"><span class="tag">Reading</span> 4 min, then 6 min · Core77, 2010 and 2013 · free to read</p>
+    </li>
+    <li>
+      <h3><a href="https://sites.temple.edu/stevenb/2011/06/02/prominent-design-thinker-moves-on/">Steven Bell, Prominent Design Thinker Moves On</a></h3>
+      <p>In 2011 Bruce Nussbaum, the journalist who had done much to popularise design thinking, called it a failed experiment in Fast Company. That article could not be checked at source, so it is quoted here as Bell quotes it: <q>The decade of Design Thinking is ending and I, for one, am moving on.</q> His complaint was that companies turned it into a <q>linear, gated, by-the-book methodology that delivered, at best, incremental change and innovation</q>. In a <a href="https://www.carnegiecouncil.org/media/podcast/20150928-can-human-centered-design-fix-humanitarian-aid">2015 Carnegie Council interview</a> he added: <q>Designers began telling me the truth about success rates. It boggled my mind. The success rates were, in fact, extremely low.</q> Testimony, not data, from someone launching a successor idea and a book.</p>
+      <p class="meta"><span class="tag">Reading</span> 3 min · Steven Bell, 2011 · free to read</p>
+    </li>
+    <li>
+      <h3><a href="https://www.technologyreview.com/2023/02/09/1067821/design-thinking-retrospective-what-went-wrong/">Rebecca Ackermann, Design thinking was supposed to fix the world. Where did it go wrong?</a></h3>
+      <p>The best single long read on what happened after the workshops, with cases and outcomes: school cafeterias in San Francisco, health centres in Lusaka, workshop ideas at Google that rarely shipped. <q>Execution has always been the sticky wicket for design thinking.</q> It quotes both sides, Tim Brown for IDEO included, and its verdict is balanced: the method's greatest positive impact may have been <q>in the stories it's helped tell</q>. Journalism built on interviews, mostly about public-sector and social projects rather than commercial products.</p>
+      <p class="meta"><span class="tag">Reading</span> about 18 min · MIT Technology Review, 2023 · free articles are metered</p>
+    </li>
+    <li>
+      <h3><a href="https://www.jonpeddie.com/news/the-shape-of-things-to-come/">Jon Peddie Research, The shape of things to come (IDEO's 2023 layoffs)</a></h3>
+      <p>IDEO cut staff twice in 2023, the second time by a quarter: layoffs <q>which will add up to 125 people, or 25% of the current 500 head count</q>. <a href="https://fortune.com/asia/2025/04/30/ideo-names-mike-peng-ceo-ai-design-thinking/">Fortune</a> later described <q>two rounds of layoffs that together reduced the company's global workforce by about a third, to fewer than 400 people, down from a total headcount of about 725 in 2020</q>. The percentages differ because the baselines differ. Read it with Jakob Nielsen's <a href="https://jakobnielsenphd.substack.com/p/ux-roundup-20231106">dissent</a>: <q>cutting half the staff is not a sign that something is fundamentally wrong with IDEO</q>. A consultancy shrinking is not evidence that a method fails; the sources point to clients building their own design teams, smaller consulting budgets and AI. The original Fast Company report could not be checked.</p>
+      <p class="meta"><span class="tag">Reading</span> about 4 min · Jon Peddie Research, 2023 · free to read; Fortune is metered</p>
+    </li>
+  </ul>
+
+  <h2 id="communities">Where to practise with other people</h2>
+  <p>Reading about interviews is not interviewing. These are free places to meet people who do this work, ask them questions and get feedback. Each page was checked on 5 December 2026.</p>
+  <ul class="resource-list">
+    <li>
+      <h3><a href="https://www.mindtheproduct.com/producttank/">ProductTank meetups</a></h3>
+      <p>Informal evenings for local product people: a couple of talks, questions, and conversation afterwards. The page says every ProductTank is free to attend, run by volunteers and paid for by sponsors, and lists more than 200 chapters. Go to hear product managers describe discovery in their own words, and to practise asking someone about their work.</p>
+      <p class="meta">In person, in more than 200 cities · Mind the Product, owned by Pendo · free to attend</p>
+    </li>
+    <li>
+      <h3><a href="https://www.mindtheproduct.com/product-management-slack-community/">Mind the Product Slack community</a></h3>
+      <p>A large Slack for product people, with house rules and a channel where you can ask for feedback on your product. You join by asking for an invitation with your email address. Read the rules on self-promotion before you post.</p>
+      <p class="meta">Online · Mind the Product, which counts more than 60,000 members · no fee mentioned on the page</p>
+    </li>
+    <li>
+      <h3><a href="https://researchops.community/">ResearchOps Community</a></h3>
+      <p>A global Slack for people who plan, run and support user research, with town halls and events. Its scope includes recruiting participants, consent and managing research data, the practical side of the interviews you will run. New members join from a wait-list once a month, so apply early.</p>
+      <p class="meta">Online · ResearchOps Community, which counts more than 16,000 members · no fee mentioned on the page or the form</p>
+    </li>
+    <li>
+      <h3><a href="https://ux.stackexchange.com/">User Experience Stack Exchange</a></h3>
+      <p>A moderated question-and-answer site for designers and researchers that welcomes questions about user research. It is not a discussion forum: ask one specific question that can be answered, and search first. Reading needs no account.</p>
+      <p class="meta">Online · Stack Exchange network · open to everyone</p>
+    </li>
+  </ul>
+
+  <h2 id="also-cited">Also cited in the lessons</h2>
+  <p>Sources that a lesson uses for one point, and that are not in the lists above. Each is described where it is used.</p>
+  <ul>
+    <li><a href="https://designthinking.ideo.com/process">IDEO, the process page of its design thinking site</a>: its seven phases, and the rhythm of creating choices and making choices. Used in <a href="lessons/0002-the-process.html">lesson 2</a>.</li>
+    <li><a href="https://www.designcouncil.org.uk/resources/framework-for-innovation/">Design Council, <cite>Framework for Innovation</cite></a>: the two diamonds in the Council’s own words. Used in <a href="lessons/0002-the-process.html">lesson 2</a>.</li>
+    <li><a href="https://www.ibm.com/training/enterprise-design-thinking/framework">IBM, <cite>Enterprise Design Thinking Framework</cite></a>: a loop of three activities in place of five modes. Used in <a href="lessons/0002-the-process.html">lesson 2</a>.</li>
+    <li><a href="https://doi.org/10.1145/3292500.3330744">Bernardi, Mavridis and Estevez, <cite>150 Successful Machine Learning Models: 6 Lessons Learned at Booking.com</cite></a> (ACM, 2019): the publisher’s copy of the paper listed under For data scientists; it may ask for a university login. Used in <a href="lessons/0001-why-design-thinking.html">lesson 1</a>.</li>
+    <li><a href="https://www.nngroup.com/articles/first-rule-of-usability-dont-listen-to-users/">Jakob Nielsen, <cite>First Rule of Usability? Don’t Listen to Users</cite></a> (Nielsen Norman Group, 2001): watching what people do, against asking what they would do. Used in <a href="lessons/0003-empathize-and-define.html">lesson 3</a>.</li>
+    <li><a href="https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/">Jakob Nielsen, <cite>Why You Only Need to Test with 5 Users</cite></a> (Nielsen Norman Group, 2000): the model behind the argument for a handful of sessions. Used in <a href="lessons/0003-empathize-and-define.html">lesson 3</a>.</li>
+    <li><a href="https://medium.com/@davegray/updated-empathy-map-canvas-46df22df3c8a">Dave Gray, <cite>Updated Empathy Map Canvas</cite></a> (Medium): the canvas behind the empathy map. Used in <a href="lessons/0003-empathize-and-define.html">lesson 3</a>.</li>
+    <li><a href="https://www.designkit.org/methods/brainstorm-rules.html">IDEO.org, <cite>Brainstorm Rules</cite></a> (Design Kit): the seven rules, four of which the assignment uses. Used in <a href="lessons/0004-ideate-prototype-test.html">lesson 4</a>.</li>
+    <li><a href="https://www.ideou.com/pages/design-thinking">IDEO U, its design thinking page</a>: a fourth factor, responsibility, set beside the three lenses. Used in <a href="lessons/0005-design-thinking-in-product-management.html">lesson 5</a>.</li>
+    <li><a href="https://www.producttalk.org/rise-modern-product-discovery/">Teresa Torres, <cite>The Rise of Modern Product Discovery</cite></a> (Product Talk): where product discovery came from. Used in <a href="lessons/0005-design-thinking-in-product-management.html">lesson 5</a>.</li>
+    <li><a href="https://jobstobedone.org/radio/the-mattress-interview-part-one/">Jobs-to-be-Done Radio, <cite>The Mattress Interview: A JTBD Switch Interview</cite></a> (full transcript): one interview about a real switch, from start to finish. Used in <a href="lessons/0006-jobs-to-be-done.html">lesson 6</a>.</li>
+    <li><a href="https://jobstobedone.org/radio/unpacking-the-progress-making-forces-diagram/">Jobs-to-be-Done Radio, <cite>Unpacking the Progress Making Forces Diagram</cite></a> (full transcript): the four forces behind a switch. Used in <a href="lessons/0006-jobs-to-be-done.html">lesson 6</a>.</li>
+    <li><a href="https://strategyn.com/jobs-to-be-done-template/">Strategyn, <cite>Jobs-to-be-Done Template</cite></a> (vendor material): Tony Ulwick’s format for a job statement. Used in <a href="lessons/0006-jobs-to-be-done.html">lesson 6</a> and <a href="reference/glossary.html">the glossary</a>.</li>
+    <li><a href="https://strategyn.com/outcome-driven-innovation-process/">Strategyn, <cite>The Innovation Process</cite></a> (vendor material): the firm’s success-rate claim and the basis it gives for it. Used in <a href="lessons/0006-jobs-to-be-done.html">lesson 6</a>.</li>
+    <li><a href="https://pubmed.ncbi.nlm.nih.gov/16507066/">Roediger and Karpicke, <cite>Test-enhanced learning: taking memory tests improves long-term retention</cite></a> (Psychological Science, 2006; abstract on PubMed): testing yourself against re-reading. Used in <a href="tutor.html">the AI tutor page</a>.</li>
+  </ul>
+
+  <p class="meta">Links were checked on 5 December 2026. Times are the publisher's figure where the page gives one, and an estimate from the length of the page where this list says “about”. Licences are given where the source states one; where none is stated, link to the source rather than copying it. Quotations are exact and come from the page linked beside them.</p>
+
+  <nav class="pager" aria-label="Related pages">
+    <a href="reference/cheat-sheet.html"><span>Back</span>Cheat sheet</a>
+    <a class="next" href="assignment.html"><span>Next</span>The assignment</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <p>Design Thinking for Data Scientists: a short course for graduate students.</p>
+    <p>Sources are linked where they are used, and the annotated list is on the <a href="resources.html">Resources</a> page.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,17 @@
+# Never commit recordings of people.
+*.mp3
+*.m4a
+*.wav
+*.ogg
+*.mp4
+*.mov
+*.webm
+
+# Local Claude Code state
+.claude/settings.local.json
+
+# Python and OS noise
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

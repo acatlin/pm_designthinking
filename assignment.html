@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assignment: a design sprint in a repo · Design Thinking for Data Scientists</title>
+<meta name="description" content="A one-week design-thinking assignment for data science students: three real interviews, a point of view, a tested prototype and a product brief, with Claude Code as an agentic teammate.">
+<link rel="stylesheet" href="assets/css/course.css">
+<script src="assets/js/course.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="site-title" href="index.html">Design Thinking <span>for Data Scientists</span></a>
+    <nav aria-label="Site">
+      <ul class="site-nav">
+        <li><a href="index.html#lessons">Lessons</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="assignment.html" aria-current="page">Assignment</a></li>
+        <li><a href="tutor.html">AI tutor</a></li>
+        <li><a href="reference/cheat-sheet.html">Cheat sheet</a></li>
+        <li><a href="reference/glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="prose">
+  <p class="eyebrow">Assignment · one week · about six hours</p>
+  <h1>A design sprint in a repo</h1>
+  <p class="lede">One brief. Three real people. One tested prototype. And an AI teammate that does the legwork and leaves the thinking to you.</p>
+
+  <div class="callout win">
+    <p class="callout-title">What you will have at the end</p>
+    <ul>
+      <li>A <a href="reference/glossary.html#point-of-view">point of view</a> that you can defend with things real people said and did.</li>
+      <li>A prototype that two people have tried, and that you changed because of what they did.</li>
+      <li>A one-page product brief with a success metric that measures what changes for the user, not how well a model fits.</li>
+      <li>An <a href="reference/glossary.html#evidence-trail">evidence trail</a>: every claim in the brief traces back to a numbered quote or observation.</li>
+    </ul>
+  </div>
+
+  <h2 id="brief">The brief</h2>
+  <p>You work at Kestrel Mobile, a phone maker that does not exist. The head of product has sent you a memo. The weekly screen-time report, she writes, <q>only looks backwards</q>. She wants a model that forecasts each owner's screen time for the coming week and warns them mid-week when they are on course to go over.</p>
+  <p>It is a reasonable request, and a familiar one: a solution, handed over as if it were a problem. You could open a notebook today. For this assignment you will do something else first. You will find out what the people who get that report are actually trying to do, and let that decide what is worth building.</p>
+  <p>You may end up recommending the forecast. You may not. Neither answer is graded; the reasoning is.</p>
+  <p><a class="button" href="downloads/design-sprint-starter-kit.zip" download>Download the starter kit (.zip)</a></p>
+  <p class="meta">The kit holds the full memo (<code>brief.md</code>), a template for every step, the rubric, an evidence-trail checker that needs only Python, and the rules and skills that turn Claude Code into a coach. Three other briefs are included in <code>briefs/</code> if your instructor assigns a different one.</p>
+
+  <h2 id="agentic">Why an agent, and not a chat window</h2>
+  <p>Your work in this assignment lives in files: interview notes, insights, a point of view, a prototype. Claude Code works in those files with you. It can read all your notes at once, number every quote, check that each insight points at real evidence, build a clickable prototype, and tell you where your reasoning is thin. A chat window can only see what you paste into it.</p>
+  <p>The kit also changes how the agent behaves. A file called <code>CLAUDE.md</code> gives it three rules, and they are the rules of the assignment:</p>
+  <ol>
+    <li><strong>The AI never stands in for a person.</strong> It may not invent, complete or polish a quote, an observation or a reaction to your prototype. You can rehearse an interview with a simulated person, but a rehearsal is never evidence.</li>
+    <li><strong>You do the judging.</strong> The agent organises, proposes, challenges and builds. You decide what the insight is, which need matters, which idea to pursue, and what a test showed.</li>
+    <li><strong>Keep the trail.</strong> Every insight cites evidence. The point of view cites insights. The prototype names the assumption it tests. A small script, <code>trail.py</code>, checks all of it.</li>
+  </ol>
+  <p>If you ask the agent to make up a quote so that a check passes, it will refuse and tell you why. That is deliberate.</p>
+  <p>The rules come from evidence, not from caution. The Nielsen Norman Group compared AI-generated <a href="reference/glossary.html#synthetic-user">synthetic users</a> with its own interviews of real people and concluded that <q><a href="https://www.nngroup.com/articles/synthetic-users/">user research needs real users</a></q>. And in a trial with nearly a thousand school students, those given an unrestricted chatbot for practice went on to do worse without it: <q><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/">on the exam, students in the GPT Base arm perform statistically significantly worse than students in the control arm by 17%</a></q>. A version that gave hints and withheld answers largely removed the harm. The kit's agent is built the second way.</p>
+
+  <div class="table-wrap">
+    <table>
+      <caption>Six commands the kit adds to Claude Code</caption>
+      <thead><tr><th scope="col">Command</th><th scope="col">What it does</th><th scope="col">What it will not do</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><code>/tutor</code></th><td>Teaches you the method on this brief, one question at a time</td><td>Write your interview questions or your point of view</td></tr>
+        <tr><th scope="row"><code>/interview-practice</code></th><td>Plays a made-up person so that you can rehearse, then coaches you on how you asked</td><td>Count as evidence</td></tr>
+        <tr><th scope="row"><code>/synthesize</code></th><td>Numbers your quotes and proposes themes for you to keep, merge or reject</td><td>Decide what the insight is</td></tr>
+        <tr><th scope="row"><code>/challenge</code></th><td>Goes through your reasoning as a sceptical product manager would</td><td>Rewrite your work</td></tr>
+        <tr><th scope="row"><code>/prototype</code></th><td>Builds the cheapest thing a person can react to, with made-up data</td><td>Build or train a model</td></tr>
+        <tr><th scope="row"><code>/check</code></th><td>Runs the trail checker, scans for personal details, and rates the work against the rubric</td><td>Fix a gap by writing evidence</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="week">The week, step by step</h2>
+  <p>Work alone or in a pair, as your instructor decides. Commit after every step, so that the history shows how your thinking moved. The kit's <code>README.md</code> repeats these steps with the exact file names.</p>
+
+  <ol class="steps">
+    <li>
+      <h3>Frame and plan <span class="time">45 minutes</span></h3>
+      <p>Read the memo. Before anything else, write down what you would build today. Then write a research plan: what you need to learn, the assumptions you are making, who you will talk to, and six to eight open questions. Use <code>/tutor</code> to pressure-test the questions and <code>/interview-practice</code> to rehearse.</p>
+      <p class="meta">Done when your questions contain no <q>would you…</q> and no mention of a solution. <a href="lessons/0001-why-design-thinking.html">Lesson 1</a> is about briefs like this one.</p>
+    </li>
+    <li>
+      <h3><span class="mode empathize">Empathize</span> Talk to three people <span class="time">3 × 20 minutes, plus write-up</span></h3>
+      <p>Interview at least three people who are not in this course, and make one of them unlike you. Ask about the last time something happened; follow the feeling; never pitch. The same day, write each conversation up: their words as quotes, and what they <em>did</em> as observations.</p>
+      <p class="meta">Done when you have three write-ups, each with the person's consent recorded. <a href="lessons/0003-empathize-and-define.html">Lesson 3</a> shows how to ask and what to write down.</p>
+    </li>
+    <li>
+      <h3><span class="mode define">Define</span> Decide what the problem is <span class="time">60 minutes</span></h3>
+      <p>Note the patterns you see before you ask the agent. Then run <code>/synthesize</code>, judge the themes it proposes, and write each <a href="reference/glossary.html#insight">insight</a> in your own words. Write a point of view and three <a href="reference/glossary.html#how-might-we">How might we</a> questions. Run <code>/challenge</code> and answer what it throws at you.</p>
+      <p class="meta">Done when every insight rests on at least two people, and you can say how your point of view differs from the memo. <a href="lessons/0003-empathize-and-define.html">Lesson 3</a> covers the point of view; <a href="lessons/0006-jobs-to-be-done.html">lesson 6</a> adds a second way to write it.</p>
+    </li>
+    <li>
+      <h3><span class="mode ideate">Ideate</span> Go wide, then choose <span class="time">30 minutes</span></h3>
+      <p>Write your own ideas first, for five minutes, before the agent sees the question. Then ask it for ideas that are different in kind from yours. Choose one, and name the <a href="reference/glossary.html#riskiest-assumption">riskiest assumption</a> behind it.</p>
+      <p class="meta">Done when you have fifteen or more ideas, one choice and one assumption. Why yours first: in one experiment, <q><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532/">generative AI–enabled stories are more similar to each other than stories by humans alone</a></q>. <a href="lessons/0004-ideate-prototype-test.html">Lesson 4</a> has the rest.</p>
+    </li>
+    <li>
+      <h3><span class="mode prototype">Prototype</span> Build a question <span class="time">60 minutes</span></h3>
+      <p>Run <code>/prototype</code>. It agrees with you what you are testing, proposes the cheapest form, and builds it. If your idea needs a model, the prototype fakes the model's output by hand, which is called a <a href="reference/glossary.html#wizard-of-oz">Wizard of Oz</a> prototype. Resist polishing: rough things get honest reactions.</p>
+      <p class="meta">Done when a person could do something with it in two minutes.</p>
+    </li>
+    <li>
+      <h3><span class="mode test">Test</span> Watch two people use it <span class="time">2 × 15 minutes, plus write-up</span></h3>
+      <p>Put the prototype in front of at least two people, one of them new. Give a task, then be quiet and watch. Record what worked, what could be improved, their questions and their ideas: the four boxes of the <a href="reference/glossary.html#feedback-grid">feedback grid</a>. Change the prototype because of what you saw.</p>
+      <p class="meta">Done when at least one change traces back to something a person did or said.</p>
+    </li>
+    <li>
+      <h3>Deliver <span class="time">60 minutes</span></h3>
+      <p>Write one page back to the head of product: the problem as you now understand it, the evidence, what you propose, how success would be measured, the risks, and what you would test next. Write your reflection yourself, without the agent. Complete your AI log. Run <code>/check</code>.</p>
+      <p class="meta">Done when the trail check reports nothing failed and nothing left to finish, and you can explain every warning. <a href="lessons/0005-design-thinking-in-product-management.html">Lesson 5</a> explains the brief's metric and its four risks.</p>
+    </li>
+  </ol>
+
+  <h2 id="submit">What you submit</h2>
+  <ul class="checklist">
+    <li>Three or more interview write-ups, with consent recorded and no names</li>
+    <li>Your insights, each citing numbered evidence</li>
+    <li>A point of view and three How might we questions</li>
+    <li>Fifteen or more ideas, a choice, and its riskiest assumption</li>
+    <li>A prototype, and a note of what is faked</li>
+    <li>Two or more test write-ups, and the change they led to</li>
+    <li>A one-page product brief</li>
+    <li>A reflection (about 300 words, your own) and your AI log</li>
+  </ul>
+  <p>Submit the repository or a zip of the folder, as your instructor asks.</p>
+
+  <h2 id="rubric">How it is graded</h2>
+  <p>The work is graded on the quality of the thinking and the honesty of the trail. A rough prototype that taught you something beats a polished one that did not. The full rubric, with a description of each level, is <code>RUBRIC.md</code> in the kit.</p>
+  <div class="table-wrap">
+    <table id="rubric-table">
+      <thead><tr><th scope="col">Criterion</th><th scope="col">Points</th><th scope="col">Full marks look like</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Empathize</th><td>20</td><td>Real people with real range; open questions about specific past occasions; quotes and observations; a gap noticed between what someone said and did</td></tr>
+        <tr><th scope="row">Define</th><td>20</td><td>Insights that explain <em>why</em>, each backed by two or more people; a point of view with no solution hidden in the need</td></tr>
+        <tr><th scope="row">Ideate</th><td>10</td><td>Fifteen or more ideas with real spread, yours first; a reasoned choice; the riskiest assumption named</td></tr>
+        <tr><th scope="row">Prototype</th><td>15</td><td>The cheapest thing that tests that assumption; a person can do something with it; what is faked is stated</td></tr>
+        <tr><th scope="row">Test</th><td>15</td><td>Two or more real people, one new; honest negatives recorded; a change that follows from them</td></tr>
+        <tr><th scope="row">Product brief</th><td>10</td><td>One page a busy stakeholder could act on; claims cite evidence; a user-outcome metric with a number and a guardrail</td></tr>
+        <tr><th scope="row">Process and reflection</th><td>10</td><td>The trail check passes; commits show the work growing; the AI log includes a place where you overruled the AI</td></tr>
+      </tbody>
+      <tfoot><tr><th scope="row">Total</th><td>100</td><td></td></tr></tfoot>
+    </table>
+  </div>
+  <div class="callout warn">
+    <p class="callout-title">The one way to fail</p>
+    <p>Invented participants, invented quotes, or a simulated interview presented as real. If the people are not real, there is nothing to grade.</p>
+  </div>
+
+  <h2 id="people">Talking to people: ground rules</h2>
+  <ul>
+    <li><strong>Ask first.</strong> Say who you are, that this is a class exercise, how long it takes, and that they can stop or skip anything. The kit has a short script in <code>research/consent.md</code>.</li>
+    <li><strong>No names.</strong> Call people P1, P2, T1. Leave out employers, usernames and anything else that would identify them.</li>
+    <li><strong>No recordings in the repository.</strong> Take notes. If someone agrees to be recorded, keep the recording off shared drives and delete it once your notes are written.</li>
+    <li><strong>Their numbers are theirs.</strong> If you ask someone to read out their screen time, ask permission first, and write down only the figure.</li>
+  </ul>
+  <p class="meta">Your instructor will tell you whether your institution asks for anything more before class interviews.</p>
+
+  <h2 id="ai-log">Using the AI honestly</h2>
+  <p>You are expected to use Claude Code, and to say how. The kit includes an <code>AI-LOG.md</code> with one row for each substantial request: what you asked, what came back, and what you kept, changed or threw away, and why. A log in which the AI was never wrong is not believable, and is graded accordingly. The reflection is the one piece you write alone.</p>
+
+  <div class="callout ask">
+    <p class="callout-title">Stuck, or curious?</p>
+    <p>Inside the kit, type <code>/tutor</code> and say where you are stuck. Without the kit, the <a href="tutor.html">AI tutor prompt</a> works in any chat assistant. The <a href="reference/cheat-sheet.html">cheat sheet</a> has every template on one page.</p>
+  </div>
+
+  <nav class="pager" aria-label="Related pages">
+    <a href="index.html#lessons"><span>Before you start</span>The six lessons</a>
+    <a class="next" href="tutor.html"><span>Next</span>The AI tutor</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <p>Design Thinking for Data Scientists: a short course for graduate students. Kestrel Mobile and everyone in its memo are fictional.</p>
+    <p>Sources are linked where they are used, and the annotated list is on the <a href="resources.html">Resources</a> page.</p>
+  </div>
+</footer>
+</body>
+</html>

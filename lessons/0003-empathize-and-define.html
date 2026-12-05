@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 3: From interviews to a point of view · Design Thinking for Data Scientists</title>
+<meta name="description" content="How to ask people about what they did and not what they think, what a handful of interviews can and cannot show, and how to turn a page of notes into a point of view: user, need, insight.">
+<link rel="stylesheet" href="../assets/css/course.css">
+<script src="../assets/js/course.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="site-title" href="../index.html">Design Thinking <span>for Data Scientists</span></a>
+    <nav aria-label="Site">
+      <ul class="site-nav">
+        <li><a href="../index.html#lessons" aria-current="true">Lessons</a></li>
+        <li><a href="../resources.html">Resources</a></li>
+        <li><a href="../assignment.html">Assignment</a></li>
+        <li><a href="../tutor.html">AI tutor</a></li>
+        <li><a href="../reference/cheat-sheet.html">Cheat sheet</a></li>
+        <li><a href="../reference/glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="prose">
+  <ol class="lesson-steps" aria-hidden="true">
+    <li class="past"></li><li class="past"></li><li aria-current="step"></li><li></li><li></li><li></li>
+  </ol>
+  <p class="eyebrow">Lesson 3 of 6 · about 12 minutes</p>
+  <h1>From interviews to a point of view</h1>
+  <p class="lede">Lesson 1 left you with an instruction: go and ask people. This lesson covers the two <a href="../reference/glossary.html#mode">modes</a> that do it. <a href="../reference/glossary.html#empathize">Empathize</a> is asking well, and produces notes. <a href="../reference/glossary.html#define">Define</a> turns the notes into one sentence that could be wrong.</p>
+
+  <div class="callout win">
+    <p class="callout-title">By the end you can</p>
+    <p>Write interview questions that ask about the past, and turn a page of notes into a <strong>point of view</strong>: user, need, insight.</p>
+  </div>
+
+  <h2 id="ask">Ask what happened</h2>
+  <p>Three rules from a usability researcher, written in 2001:</p>
+  <blockquote>
+    <p>Watch what people actually do. Do not believe what people say they do. Definitely don't believe what people predict they may do in the future.</p>
+    <footer>Jakob Nielsen, <a href="https://www.nngroup.com/articles/first-rule-of-usability-dont-listen-to-users/"><cite>First Rule of Usability? Don't Listen to Users</cite></a> (Nielsen Norman Group, 2001)</footer>
+  </blockquote>
+  <p>His reasons are about measurement error. People <q>bend the truth to be closer to what they think you want to hear</q>, they report <q>what they remember doing</q>, and they <q>rationalize their behavior</q>. An interview is a biased instrument, and its rules are corrections for known biases.</p>
+  <p>The d.school's <a href="https://dschool.stanford.edu/tools/design-thinking-bootleg"><cite>Design Thinking Bootleg</cite></a> has a card on interviewing: <q>Never say “usually” when asking a question. Instead, ask about a specific occurrence.</q> Its example: <q>Tell me about the last time you ____.</q></p>
+  <div class="table-wrap">
+    <table>
+      <caption>Working rules for a first interview</caption>
+      <thead>
+        <tr><th scope="col">Rule</th><th scope="col">Ask</th><th scope="col">Never ask</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">The last time, not the usual</th><td><q>Tell me about the last time you …</q></td><td><q>How do you usually …?</q></td></tr>
+        <tr><th scope="row">The story, then the reason</th><td><q>Walk me through it. What did you do next?</q> Then: <q>Why was that?</q></td><td><q>Do you like …?</q></td></tr>
+        <tr><th scope="row">No pitch</th><td><q>What happened then?</q></td><td><q>Don't you think …?</q>, or anything that mentions your idea</td></tr>
+        <tr><th scope="row">No predictions</th><td><q>What did you do the last time?</q></td><td><q>Would you use …?</q></td></tr>
+        <tr><th scope="row">Watch as well as listen</th><td><q>Can you show me?</q></td><td>For a description of something you could watch</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The d.school's <a href="https://web.stanford.edu/~mshanks/MichaelShanks/files/509554.pdf"><cite>Process Guide</cite></a> gives the Empathize mode three verbs: observe, engage, and watch and listen. Its reason for combining them: <q>Some of the most powerful realizations come from noticing a disconnect between what someone says and what he does.</q> That disconnect is the <a href="../reference/glossary.html#say-do-gap">say-do gap</a>, and it is often the finding.</p>
+  <p>Choose people for how different they are, and include an <a href="../reference/glossary.html#extreme-user">extreme user</a>, for whom the problem is far worse than usual. The Bootleg's reason: <q>the needs of extreme users often coincide with the needs of a wider population.</q></p>
+
+  <h2 id="how-many">Enough people to find, too few to count</h2>
+  <p>The objection: five interviews prove nothing. It depends on what you want to prove. Jakob Nielsen and Tom Landauer <a href="https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/">modelled</a> the share of a design's usability problems found by testing it with <var>n</var> people as 1 − (1 − <var>L</var>)<sup><var>n</var></sup>, where <var>L</var> is the chance that one person meets a given problem: <q>The typical value of L is 31%, averaged across a large number of projects we studied.</q> Five people then find about 85%.</p>
+  <p>Nielsen's colleague Raluca Budiu <a href="https://www.nngroup.com/articles/5-test-users-qual-quant/">gave the reason</a> so few are enough: <q>if one person falls into a pothole, you know you need to fix it. You don’t need 100 people to fall into it to decide it needs fixing.</q><span class="snref"></span><span class="sidenote">Budiu lists the model's assumptions: that you are looking for problems and not measuring them, that <q>any issue that somebody encounters is a valid one worth fixing</q>, and that each person has a 31% chance of meeting each problem. She adds: <q>The 31% number was based on an average across several projects run in the early 90s.</q> Nielsen's own limit: <q>The formula only holds for comparable users who will be using the site in fairly similar ways.</q> Both write for the Nielsen Norman Group, a firm that sells usability training.</span></p>
+  <p>That is detection, and detection needs far fewer people than estimation. Try to estimate: three of five people describe the same difficulty, and the 95% interval for the true share is 23% to 88%. A handful of interviews tells you that something happens, and why. It cannot tell you how often.<span class="snref"></span><span class="sidenote">The arithmetic here is ours; the interval is a Wilson interval. Detection has limits too. By the same formula, the assignment's three interviews meet a difficulty that affects 31% of people 67% of the time, and five interviews meet one that affects 10% only 41% of the time: expect to miss what is rare. The model was built for usability tests of one design, and applying it to interviews is an analogy.</span></p>
+  <p>Could a <a href="../reference/glossary.html#synthetic-user">synthetic user</a>, a person invented by a language model, stand in? The Nielsen Norman Group compared them with its own interviewees: <q><a href="https://www.nngroup.com/articles/synthetic-users/">Real people care about some things more than others. Synthetic users seem to care about everything.</a></q> In a second comparison: <q><a href="https://www.nngroup.com/articles/synthetic-users-vs-human-respondents/">Our synthetic respondents collapsed onto a dozen labels; the humans spread across more than 50.</a></q> Surprises live in the tail, and the model dropped the tail. A simulated interview is good for rehearsing your questions. Nothing it says is evidence.</p>
+
+  <h2 id="define">From a page of notes to one sentence</h2>
+  <p>The guide: <q>The goal of the Define mode is to craft a meaningful and actionable problem statement – this is what we call a point-of-view.</q> Three moves get you there.</p>
+  <p><strong>Unpack.</strong> An <a href="../reference/glossary.html#empathy-map">empathy map</a> sorts one person's notes into four boxes: says, does, thinks, feels. You observed the first two and inferred the second two. Dave Gray's <a href="https://medium.com/@davegray/updated-empathy-map-canvas-46df22df3c8a">canvas</a> draws those inside a head, because they <q>can be guessed or inferred but never observed</q>. Label them as yours.</p>
+  <p><strong>Find an insight.</strong> An observation is what you saw. An <a href="../reference/glossary.html#insight">insight</a> is a non-obvious reading of why. Insights, the guide warns, <q>emerge from a process of synthesizing information to discover connections and patterns</q>. Look first where what someone said and what they did disagree. In the assignment an insight rests on at least two pieces of evidence.</p>
+  <p><strong>Name the need as a verb.</strong> The worksheet of the d.school's <a href="https://dschool.stanford.edu/tools/the-gift-giving-project">Gift-Giving Project</a> defines needs as <q>things they are trying to do</q>, with the instruction <q>use verbs</q>. A <a href="../reference/glossary.html#need">need</a> is a verb. A noun is a solution in disguise: it has already decided the answer.</p>
+  <p>The same worksheet joins the parts into one sentence, the <a href="../reference/glossary.html#point-of-view">point of view</a>. Read each column downwards.</p>
+
+  <figure>
+    <p class="template"><span class="slot">user</span> needs a way to <span class="slot">need</span> because <span class="slot">insight</span>.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th scope="col">Part, and its test</th><th scope="col">Weak</th><th scope="col">Strong</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">User: a person you can picture, in a situation</th><td>Runners</td><td>A woman in her first month of running, who goes out after work,</td></tr>
+          <tr><th scope="row">Need: a verb, something she is trying to do</th><td>need a route planner</td><td>needs a way to know that a route is safe before she sets out,</td></tr>
+          <tr><th scope="row">Insight: a non-obvious reading of why, from evidence</th><td>because they run the same loop every time.</td><td>because what keeps her on one loop is doubt, not habit.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <figcaption>A point of view in three parts. The sentence form is the d.school's, from the Gift-Giving Project worksheet, which is a download from the page linked above. The runner is invented. In the weak column the user is a crowd, the need is a noun, and the reason repeats what anyone can see.</figcaption>
+  </figure>
+
+  <p>The weak sentence is true and useless: it permits one answer. The strong one could be wrong, which is its value, and it permits others: a lit track, a running partner.</p>
+  <p>Last, open the problem again with a <a href="../reference/glossary.html#how-might-we">How might we</a> question, which the guide calls a <q>great transition step</q> into ideas. For the runner: <q>How might we let a new runner know that a route is safe before she sets out?</q> The question is too narrow if it names a solution, and too wide if nothing in it comes from your interviews.</p>
+
+  <div class="callout ds">
+    <p class="callout-title">In your language</p>
+    <p>Interviews are exploratory analysis of a problem that nobody has recorded yet. A point of view is a hypothesis about a need, specific enough to be false, and <a href="0004-ideate-prototype-test.html">lesson 4</a> tests it on people. The analogy stops at sampling. You are looking for surprises, not estimating a mean, so you sample for range and not for representativeness. And you report readings, never rates.</p>
+  </div>
+
+  <div class="reveal" id="l3-point-of-view" data-min-chars="120">
+    <p class="reveal-title">Your turn: from notes to a point of view</p>
+    <p>A team has been asked to build a sales forecast for small shops. These notes are from one invented interview. P1 owns a hardware shop and has done its ordering for eleven years.</p>
+    <ol>
+      <li><strong>Said:</strong> <q>The till gives me a forecast every Monday. I look at it, then I order the way I always have.</q></li>
+      <li><strong>Did:</strong> to show last week's order he opened a paper notebook, not the till. Beside each quantity were a few words, such as <q>school fair Sat</q>.</li>
+      <li><strong>Said:</strong> <q>It said twelve bags of road salt. It didn't know snow was coming. I ordered forty and sold the lot.</q></li>
+      <li><strong>Said:</strong> <q>When the number's wrong I can't see why. With the book I can see what I was thinking.</q></li>
+      <li><strong>Said:</strong> <q>I hardly ever over-order.</q> <strong>Did:</strong> the stockroom held eleven unopened fan heaters, bought in January.</li>
+      <li><strong>Said:</strong> <q>Ordering takes twenty minutes. Time isn't the problem. It's Sunday night, wondering if I got it right.</q></li>
+    </ol>
+    <p>Before you read on, write a point of view in the form <em>[user] needs a way to [need] because [insight]</em>, and one How might we question that follows from it.</p>
+    <label for="l3-answer">Your point of view, and one How might we question</label>
+    <textarea id="l3-answer" rows="6"></textarea>
+    <p class="reveal-hint">The button unlocks once you have written a few sentences. Producing an answer first is what makes the worked one stick.</p>
+    <button type="button" class="button" data-reveal hidden>Compare with a worked answer</button>
+    <div class="reveal-answer">
+      <p><strong>A weak version.</strong> <q>Shop owners need a stock forecasting dashboard because their orders are sometimes wrong.</q> This is the brief, restated. The user is a crowd. The need is a noun, a solution in disguise, and he already owns one: he looks at it every Monday and ignores it (note 1). The reason would be true of anyone who orders anything.</p>
+      <p><strong>A stronger version.</strong> <q>The owner of a small hardware shop, who has ordered from a notebook for eleven years, needs a way to reorder with confidence, because he acts on a quantity only when he can see the reasons behind it, and the till's forecast gives him none.</q></p>
+      <p><strong>Why it is stronger.</strong> The user is one person in a situation. The need is a verb, and several things could meet it. The insight is a reading of why, and it points to evidence: the reason beside each quantity (note 2), <q>I can't see why</q> (note 4), the Sunday night (note 6). It says what the brief did not expect: accuracy is not what he is short of. Keep note 5, a say-do gap: his own method may be less reliable than he says.</p>
+      <p><strong>One question.</strong> <q>How might we show him what a suggested quantity knows about the week ahead, and what it does not?</q> It names no solution: a forecast that lists its reasons would answer it, and so would a way to add his own notes to the number.</p>
+      <p>Yours will differ, and may be better. Check it against three questions. Is your need a verb that two quite different solutions could meet? Does your insight point to at least two of the notes? Would your sentence surprise whoever asked for the forecast? Then remember that one interview makes a hypothesis: the next two are where you try to break it.</p>
+    </div>
+  </div>
+
+  <div class="callout source">
+    <p class="callout-title">Read this next · 10 minutes</p>
+    <p><a href="https://dschool.stanford.edu/tools/design-thinking-bootleg">Stanford d.school, <cite>Design Thinking Bootleg</cite></a> (2018), five cards: Interview Preparation (card 3), Interview for Empathy (4), Extreme Users (5), Point of View (11) and “How Might We” Questions (13). These are a design school's working instructions: they say what to do and give no evidence that it works. Card 11 uses four prompts in place of the one-sentence form, which is on the Gift-Giving Project worksheet.</p>
+  </div>
+
+  <div class="callout ask">
+    <p class="callout-title">Ask the tutor</p>
+    <p>Anything unclear? Ask. Paste your interview questions into the <a href="../tutor.html">AI tutor</a> and say: <q>For each question, say whether it asks about something that happened, asks for a prediction, or leads. Do not rewrite them.</q> In the assignment kit, type <code>/tutor</code>, or <code>/interview-practice</code> to rehearse on a simulated person. The terms are in the <a href="../reference/glossary.html">glossary</a>; the questions and the template are on the <a href="../reference/cheat-sheet.html">cheat sheet</a>.</p>
+  </div>
+
+  <section class="quiz" id="quiz" aria-labelledby="quiz-title">
+    <h2 class="quiz-title" id="quiz-title">Check yourself</h2>
+    <p class="quiz-intro">Six questions, from memory. Two reach back to earlier lessons on purpose. You see why as soon as you answer.</p>
+    <script type="application/json">
+{
+  "id": "lesson-3",
+  "questions": [
+    {
+      "id": "l3-q1",
+      "prompt": "You want to learn how analysts in a company find the right table for a query. Which question should open the interview?",
+      "options": ["Would you use a searchable catalogue of our tables?", "How do you usually find the tables you need?", "Tell me about the last table you looked for.", "Don't you think the documentation needs to be better?"],
+      "answer": 2,
+      "why": "It asks about one real occasion in the past, which a person can describe. The others ask for a prediction, a tidy general habit, and agreement."
+    },
+    {
+      "id": "l3-q2",
+      "prompt": "You interview five people, and three describe the same workaround. What can you report?",
+      "options": ["About sixty per cent of users rely on the workaround", "The workaround exists, and here is the reason for it", "The workaround is the most common problem that users have", "Nothing, because five people are too few to learn from"],
+      "answer": 1,
+      "why": "A handful of interviews can detect that something happens and say why. It cannot estimate how often: three in five is consistent with a true share anywhere from about a quarter to nearly nine in ten."
+    },
+    {
+      "id": "l3-q3",
+      "prompt": "A team interviews people who cycle to work. Which sentence states a need, in the sense a point of view uses?",
+      "options": ["She needs a weather app with rain alerts", "She needs a locker and a workplace shower", "She needs an electric bike with a subsidy", "She needs to arrive looking ready for work"],
+      "answer": 3,
+      "why": "A need is a verb: something the person is trying to do. The others are solutions in disguise, because each noun has already chosen the answer."
+    },
+    {
+      "id": "l3-q4",
+      "prompt": "A student says the library's desk-booking system is “fine”, then walks round every floor before she books a desk. Which line is an insight?",
+      "options": ["She trusts her own eyes more than the listing", "She walked round every floor before booking a desk", "She told us that the booking system is fine", "She needs a live map of the free desks"],
+      "answer": 0,
+      "why": "An insight is a reading of why, here of the gap between what she said and what she did. Two of the others are observations, and the last is a solution in disguise."
+    },
+    {
+      "id": "l3-q5",
+      "prompt": "From lesson 1. An interview with someone who would use the model gathers evidence for one of the three lenses. Which one?",
+      "options": ["Feasibility", "Desirability", "Viability", "Scalability"],
+      "answer": 1,
+      "why": "Desirability asks whether you are solving a problem that matters to people, and only people can tell you. Feasibility is the lens your training covers, viability is about the organisation, and scalability is not one of the three."
+    },
+    {
+      "id": "l3-q6",
+      "prompt": "From lesson 2. This lesson's two modes pull in different directions. Which statement is right?",
+      "options": ["Empathize converges; Define diverges", "Empathize and Define diverge", "Empathize diverges; Define converges", "Empathize and Define converge"],
+      "answer": 2,
+      "why": "Empathize makes options: more people, more notes. Define makes a choice: one point of view. Knowing which you are doing tells you whether to collect or to commit."
+    }
+  ]
+}
+    </script>
+    <p class="quiz-fallback">The quiz needs JavaScript. Without it, cover the page and answer from memory: what makes a question safe to ask in an interview, and what are the three parts of a point of view?</p>
+  </section>
+
+  <p class="meta">Sources were read on 5 December 2026. Quotations keep the spelling and punctuation of the originals.</p>
+
+  <nav class="pager" aria-label="Related pages">
+    <a href="0002-the-process.html"><span>Lesson 2</span>Five modes, and why they loop</a>
+    <a class="next" href="0004-ideate-prototype-test.html"><span>Lesson 4</span>Many ideas, one cheap test</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <p>Design Thinking for Data Scientists: a short course for graduate students. The shop owner and the runner on this page are invented.</p>
+    <p>Sources are linked where they are used, and the annotated list is on the <a href="../resources.html">Resources</a> page.</p>
+  </div>
+</footer>
+</body>
+</html>
